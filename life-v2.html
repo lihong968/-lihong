@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>🍱 生活會話與交流詞彙專頁（共 78 組）</title>
+<style>
+  :root {
+    --bg: #f0f4f5;
+    --surface: #ffffff;
+    --jp-color: #1d4ed8; --jp-bg: #eff6ff; --jp-border: #bfdbfe;
+    --zh-color: #0f766e; --zh-bg: #f0fdfa; --zh-border: #99f6e4;
+    --en-color: #6d28d9; --en-bg: #f5f3ff; --en-border: #ddd6fe;
+    --es-color: #b45309; --es-bg: #fffbeb; --es-border: #fde68a;
+    --border: #d5e0dc; --text: #0f172a; --muted: #475569;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Noto Sans TC", sans-serif; background: var(--bg); color: var(--text); }
+  header { background: linear-gradient(135deg, #0f766e 0%, #312e81 100%); color: #fff; padding: 18px 16px; border-bottom: 4px solid #14b8a6; }
+  .container { max-width: 1380px; margin: 0 auto; padding: 0 14px; }
+  .header-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
+  .nav-switch { display: inline-flex; gap: 8px; flex-wrap: wrap; }
+  .nav-pill { color: #fff; text-decoration: none; padding: 6px 12px; border-radius: 8px; font-size: 0.84rem; font-weight: 700; border: 1px solid rgba(255,255,255,0.35); background: rgba(15,23,42,0.35); }
+  .nav-pill.active { background: #ffffff; color: #0f172a; border-color: #ffffff; }
+  header h1 { margin: 0 0 4px 0; font-size: 1.35rem; }
+  header p { margin: 0; font-size: 0.86rem; color: #e2e8f0; }
+  .controls-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px; margin: 14px 0 12px 0; box-shadow: 0 2px 6px rgba(15,23,42,0.04); }
+  .control-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; }
+  .control-row:last-child { margin-bottom: 0; }
+  input[type="text"], select { padding: 8px 11px; border: 1px solid #cbd5e1; border-radius: 7px; font-size: 0.9rem; background: #fff; }
+  input[type="text"] { flex: 1 1 250px; }
+  select { flex: 1 1 220px; }
+  .voice-box { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: #f8fafc; padding: 10px 12px; border-radius: 8px; border: 1px solid #e2e8f0; font-size: 0.84rem; }
+  .btn { padding: 6px 9px; border: none; border-radius: 6px; font-size: 0.79rem; font-weight: 700; cursor: pointer; }
+  .btn-jp { background: var(--jp-bg); color: var(--jp-color); border: 1px solid var(--jp-border); }
+  .btn-zh { background: var(--zh-bg); color: var(--zh-color); border: 1px solid var(--zh-border); }
+  .btn-en { background: var(--en-bg); color: var(--en-color); border: 1px solid var(--en-border); }
+  .btn-es { background: var(--es-bg); color: var(--es-color); border: 1px solid var(--es-border); }
+  .btn-quad { background: #1e293b; color: #fff; }
+  .btn-playall { background: #15803d; color: #fff; padding: 7px 12px; }
+  .btn-stop { background: #e2e8f0; color: #1e293b; padding: 7px 12px; }
+  .stats-bar { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--muted); margin-bottom: 10px; }
+  .table-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow-x: auto; margin-bottom: 36px; }
+  table { width: 100%; border-collapse: collapse; min-width: 1080px; font-size: 0.88rem; }
+  thead th { background: #1e3a2f; color: #fff; text-align: left; padding: 11px 9px; position: sticky; top: 0; }
+  tbody td { padding: 10px 9px; border-bottom: 1px solid #e6ece9; vertical-align: middle; }
+  tbody tr:nth-child(even) { background: #f9fbfa; }
+  tbody tr.active-row { background: #dcfce7 !important; }
+  .audio-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+  .jp-main { font-weight: 800; color: #1e3a8a; }
+  .zh-main { font-weight: 800; color: #065f46; }
+  .sub { display: block; font-size: 0.76rem; color: #64748b; margin-top: 2px; }
+  .tag { display: inline-block; padding: 2px 6px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; background: #e2e8f0; color: #334155; margin-top: 4px; }
+  @media (max-width: 860px) {
+    .table-wrap { border: none; background: transparent; }
+    table, thead, tbody, th, td, tr { display: block; min-width: 0; }
+    thead { display: none; }
+    tbody tr { background: #fff !important; border: 1px solid var(--border); border-radius: 10px; padding: 12px; margin-bottom: 12px; }
+    tbody td { border: none; padding: 4px 0; }
+    .audio-grid { grid-template-columns: repeat(3, 1fr); margin-top: 8px; padding-top: 8px; border-top: 1px solid #e2e8f0; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="header-top">
+      <div class="nav-switch">
+        <a class="nav-pill " href="./soccer.html">⚽ 足球詞彙頁</a>
+        <a class="nav-pill active" href="./life.html">🍱 生活會話頁</a>
+        <a class="nav-pill" href="./taipei-map.html">🗺️ 台北地圖</a>
+      </div>
+      <a class="nav-pill" href="./index.html">前往足球詞彙頁 →</a>
+    </div>
+    <h1>🍱 生活會話與交流詞彙專頁（共 78 組）</h1>
+    <p>已擴充悠遊卡加值、刷卡／統編、點餐過敏、高鐵／行李寄放、B&S 破冰與防曬／行動電源等實用四語會話。</p>
+  </div>
+</header>
+<div class="container">
+  <div class="controls-card">
+    <div class="control-row">
+      <input type="text" id="searchInput" placeholder="搜尋中文、日文、英文、西班牙文、假名或拼音...">
+      <select id="categorySelect">
+        <option value="ALL">所有分類</option>
+        <option value="足球日常對話句子">足球日常對話句子（サッカー日常会話・観戦フレーズ）</option>
+<option value="練球生活與球隊日常">練球生活與球隊日常（練習生活・チーム日常会話）</option>
+<option value="生活用語與球隊社交">生活用語與球隊社交（日常会話・食事・交通・チーム交流）</option>
+<option value="超商超市與購物會話">超商超市與購物會話（コンビニ・スーパー・買い物）</option>
+<option value="餐廳點餐與飲食文化">餐廳點餐與飲食文化（レストラン・居酒屋・食事表現）</option>
+<option value="日常高頻動詞與口語反應">日常高頻動詞與口語反應（日常頻出動詞・相づち・リアクション）</option>
+<option value="交通旅遊與緊急求助">交通旅遊與緊急求助（交通・移動・宿泊・緊急トラブル）</option>
+      </select>
+      <label style="font-size:0.85rem;font-weight:700;cursor:pointer;">
+        <input type="checkbox" id="onlyStarred"> ⭐ 只看收藏
+      </label>
+    </div>
+    <div class="voice-box">
+      <label for="rateRange">語速：<span id="rateVal">0.95</span>x</label>
+      <input type="range" id="rateRange" min="0.6" max="1.3" step="0.05" value="0.95" style="width:95px;">
+      <select id="seqModeSelect" style="max-width:220px;padding:5px 8px;">
+        <option value="jp-zh">連播：🇯🇵 日 → 🇹🇼 台</option>
+        <option value="zh-jp">連播：🇹🇼 台 → 🇯🇵 日</option>
+        <option value="all4">連播：🌐 四語全播</option>
+      </select>
+      <button class="btn btn-playall" id="playAllBtn">▶ 連續播放</button>
+      <button class="btn btn-stop" id="stopBtn">⏹ 停止</button>
+      <button class="btn btn-quad" type="button" onclick="unlockVoice()">🔊 啟動語音</button>
+      <span id="voiceStatus" style="color:#475569;font-size:0.8rem;"></span>
+    </div>
+  </div>
+  <div class="stats-bar"><div id="countDisplay"></div></div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:40px;text-align:center;">★</th>
+          <th style="width:170px;">四語發音</th>
+          <th style="width:155px;">分類 / 標籤</th>
+          <th style="width:210px;">🇯🇵 日語</th>
+          <th style="width:210px;">🇹🇼 台灣中文</th>
+          <th style="width:220px;">🇬🇧 EN / 🇪🇸 ES</th>
+          <th>實戰解說</th>
+        </tr>
+      </thead>
+      <tbody id="vocabBody"></tbody>
+    </table>
+  </div>
+</div>
+<script>
+const DATA = [{"id": 146, "cat_zh": "足球日常對話句子", "cat_jp": "サッカー日常会話・観戦フレーズ", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "どこのチームを応援してるの？", "kana": "どこのちーむを おうえんしてるの？", "romaji": "Doko no chīmu o ōen shiteru no?", "zh": "你支持哪一支球隊？", "pinyin": "", "bopomofo": "", "en": "Which team do you support?", "es": "¿De qué equipo eres hincha?", "es_short": "¿De qué equipo eres?", "desc_zh": "和日本球迷破冰聊足球最常用的開場白（回答：〇〇サポです＝我是〇〇隊球迷）。", "desc_jp": "台湾の現場では「你支持哪一支球隊？」、英語で「Which team do you support?」、スペイン語で「¿De qué equipo eres hincha?」と言います。"}, {"id": 147, "cat_zh": "足球日常對話句子", "cat_jp": "サッカー日常会話・観戦フレーズ", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "昨日の試合、見た？", "kana": "きのうのしあい、みた？", "romaji": "Kinō no shiai, mita?", "zh": "昨天的比賽你看了嗎？", "pinyin": "", "bopomofo": "", "en": "Did you watch yesterday's match?", "es": "¿Viste el partido de ayer?", "es_short": "¿Viste el partido de ayer?", "desc_zh": "見面聊球賽最自然的問候語（答：ハイライトだけ見た＝只看了精華片段）。", "desc_jp": "台湾の現場では「昨天的比賽你看了嗎？」、英語で「Did you watch yesterday's match?」、スペイン語で「¿Viste el partido de ayer?」と言います。"}, {"id": 148, "cat_zh": "足球日常對話句子", "cat_jp": "サッカー日常会話・観戦フレーズ", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "今、何対何？（スコアは？）", "kana": "いま、なんたいなん？", "romaji": "Ima, nan tai nan?", "zh": "現在幾比幾？", "pinyin": "", "bopomofo": "", "en": "What's the score right now?", "es": "¿Cómo van? ¿Cuál es el marcador?", "es_short": "¿Cómo van?", "desc_zh": "中途加入看球或查詢即時比數時使用（例：2対1でリードしてる＝2比1領先中）。", "desc_jp": "台湾の現場では「現在幾比幾？」、英語で「What's the score right now?」、スペイン語で「¿Cómo van? ¿Cuál es el marcador?」と言います。"}, {"id": 149, "cat_zh": "足球日常對話句子", "cat_jp": "サッカー日常会話・観戦フレーズ", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "惜しい！あとちょっとだったのに！", "kana": "おしい！あとちょっとだったのに！", "romaji": "Oshii! Ato chotto datta noni!", "zh": "好可惜！就差那麼一點點！", "pinyin": "", "bopomofo": "", "en": "So close! Almost!", "es": "¡Qué lástima! ¡Por poco!", "es_short": "¡Por poco!", "desc_zh": "射門擦柱而出或被門將神撲救時，看球現場最常喊出的感嘆句。", "desc_jp": "台湾の現場では「好可惜！就差那麼一點點！」、英語で「So close! Almost!」、スペイン語で「¡Qué lástima! ¡Por poco!」と言います。"}, {"id": 150, "cat_zh": "足球日常對話句子", "cat_jp": "サッカー日常会話・観戦フレーズ", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "ナイスセーブ！神セーブ！", "kana": "ないすせーぶ！かみせーぶ！", "romaji": "Naisu sēbu! Kami sēbu!", "zh": "好撲救！神級撲救！", "pinyin": "", "bopomofo": "", "en": "What a save!", "es": "¡Buena parada! ¡Paradón!", "es_short": "¡Paradón!", "desc_zh": "稱讚守門員化解必進球危機的常用口語。", "desc_jp": "台湾の現場では「好撲救！神級撲救！」、英語で「What a save!」、スペイン語で「¡Buena parada! ¡Paradón!」と言います。"}, {"id": 151, "cat_zh": "足球日常對話句子", "cat_jp": "サッカー日常会話・観戦フレーズ", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "今のオフサイドじゃない？／ファウルでしょ！", "kana": "いまの おふさいどじゃない？", "romaji": "Ima no ofusaido ja nai?", "zh": "剛剛那球不是越位嗎？／明明犯規了吧！", "pinyin": "", "bopomofo": "", "en": "Wasn't that offside? / That's a foul!", "es": "¿Eso no fue fuera de juego? / ¡Eso es falta!", "es_short": "¡Eso es falta!", "desc_zh": "對裁判判決有疑問、討論 VAR 介入與否時的常見對話。", "desc_jp": "台湾の現場では「剛剛那球不是越位嗎？／明明犯規了吧！」、英語で「Wasn't that offside? / That's a foul!」、スペイン語で「¿Eso no fue fuera de juego? / ¡Eso es falta!」と言います。"}, {"id": 152, "cat_zh": "足球日常對話句子", "cat_jp": "サッカー日常会話・観戦フレーズ", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "今日の審判、基準がちょっと厳しいね（甘いね）", "kana": "きょうのしんぱん、きじゅんがきびしいね", "romaji": "Kyō no shinpan, kijun ga kibishii ne", "zh": "今天裁判的吹判尺度有點嚴格（寬鬆）呢", "pinyin": "", "bopomofo": "", "en": "The ref's standards are strict/lenient today", "es": "El árbitro está muy estricto hoy", "es_short": "El árbitro está estricto hoy", "desc_zh": "討論主審吹判尺度（ジャッジの基準）是否一致的常用說法。", "desc_jp": "台湾の現場では「今天裁判的吹判尺度有點嚴格（寬鬆）呢」、英語で「The ref's standards are strict/lenient today」、スペイン語で「El árbitro está muy estricto hoy」と言います。"}, {"id": 153, "cat_zh": "足球日常對話句子", "cat_jp": "サッカー日常会話・観戦フレーズ", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "後半から流れが変わったね", "kana": "こうはんから ながれがかわったね", "romaji": "Kōhan kara nagare ga kawatta ne", "zh": "下半場開始比賽局勢完全改變了呢", "pinyin": "", "bopomofo": "", "en": "The momentum shifted in the second half", "es": "El partido cambió en el segundo tiempo", "es_short": "Cambió el partido", "desc_zh": "評論中場休息換人調整後，場上攻守態勢逆轉的句型。", "desc_jp": "台湾の現場では「下半場開始比賽局勢完全改變了呢」、英語で「The momentum shifted in the second half」、スペイン語で「El partido cambió en el segundo tiempo」と言います。"}, {"id": 154, "cat_zh": "足球日常對話句子", "cat_jp": "サッカー日常会話・観戦フレーズ", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "あそこはパスじゃなくて打ってほしかった！", "kana": "あそこは ぱすじゃなくて うってほしかった！", "romaji": "Asoko wa pasu ja nakute utte hoshikatta!", "zh": "那個位置真希望他直接射門而不是傳球！", "pinyin": "", "bopomofo": "", "en": "I wish he had shot instead of passing there!", "es": "¡Ahí tenía que tirar en vez de pasar!", "es_short": "¡Tenía que tirar!", "desc_zh": "「打つ（うつ）」在足球口語中即指「射門」，看球時對進攻選擇的經典吐槽。", "desc_jp": "台湾の現場では「那個位置真希望他直接射門而不是傳球！」、英語で「I wish he had shot instead of passing there!」、スペイン語で「¡Ahí tenía que tirar en vez de pasar!」と言います。"}, {"id": 155, "cat_zh": "足球日常對話句子", "cat_jp": "サッカー日常会話・観戦フレーズ", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "今日は完全に力負けだったね", "kana": "きょうは かんぜんに ちからまけだったね", "romaji": "Kyō wa kanzen ni chikaramake datta ne", "zh": "今天完全是實力不如人而輸球呢", "pinyin": "", "bopomofo": "", "en": "We were completely outplayed today", "es": "Hoy nos superaron claramente", "es_short": "Nos superaron hoy", "desc_zh": "「力負け（ちからまけ）」指雙方硬實力有差距而落敗；相反運氣差惜敗稱「惜敗（せきはい）」。", "desc_jp": "台湾の現場では「今天完全是實力不如人而輸球呢」、英語で「We were completely outplayed today」、スペイン語で「Hoy nos superaron claramente」と言います。"}, {"id": 156, "cat_zh": "足球日常對話句子", "cat_jp": "サッカー日常会話・観戦フレーズ", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "今週末、一緒に蹴らない？（フットサル行かない？）", "kana": "こんしゅうまつ、いっしょに けらない？", "romaji": "Konshūmatsu, issho ni keranai?", "zh": "這週末要不要一起去踢球？（去踢五人制嗎？）", "pinyin": "", "bopomofo": "", "en": "Wanna play soccer/futsal this weekend?", "es": "¿Jugamos fútbol este fin de semana?", "es_short": "¿Jugamos este finde?", "desc_zh": "「蹴る（ける）」在球友之間常直接代稱「踢球（サッカーをする）」，邀約踢球極自然。", "desc_jp": "台湾の現場では「這週末要不要一起去踢球？（去踢五人制嗎？）」、英語で「Wanna play soccer/futsal this weekend?」、スペイン語で「¿Jugamos fútbol este fin de semana?」と言います。"}, {"id": 157, "cat_zh": "足球日常對話句子", "cat_jp": "サッカー日常会話・観戦フレーズ", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "お疲れ様でした！ナイスゲームでした！", "kana": "おつかれさまでした！ないすげーむでした！", "romaji": "Otsukaresama deshita! Naisu gēmu deshita!", "zh": "辛苦了！真是一場精彩的比賽！", "pinyin": "", "bopomofo": "", "en": "Good game! Thanks for your hard work!", "es": "¡Buen partido! ¡Buen trabajo!", "es_short": "¡Buen partido!", "desc_zh": "無論是業餘踢球結束或賽後向對手、教練、工作人員致意時最標準的禮貌用語。", "desc_jp": "台湾の現場では「辛苦了！真是一場精彩的比賽！」、英語で「Good game! Thanks for your hard work!」、スペイン語で「¡Buen partido! ¡Buen trabajo!」と言います。"}, {"id": 158, "cat_zh": "足球日常對話句子", "cat_jp": "サッカー日常会話・観戦フレーズ", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "現地観戦に行ってきたよ！（アウェー遠征）", "kana": "げんちかんせんに いってきたよ！", "romaji": "Genchi kansen ni itte kita yo!", "zh": "我去現場看球了！（客場遠征）", "pinyin": "", "bopomofo": "", "en": "I went to watch the match at the stadium!", "es": "Fui a ver el partido al estadio", "es_short": "Fui al estadio", "desc_zh": "區分「現地観戦（現場看球）」與「DAZN／テレビ観戦（看轉播）」；隨隊去客場看球稱「アウェー遠征」。", "desc_jp": "台湾の現場では「我去現場看球了！（客場遠征）」、英語で「I went to watch the match at the stadium!」、スペイン語で「Fui a ver el partido al estadio」と言います。"}, {"id": 159, "cat_zh": "足球日常對話句子", "cat_jp": "サッカー日常会話・観戦フレーズ", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "移籍の噂（うわさ）、どう思う？", "kana": "いせきのうわさ、どうおもう？", "romaji": "Iseki no uwasa, dō omou?", "zh": "你怎麼看這筆轉會傳聞？", "pinyin": "", "bopomofo": "", "en": "What do you think about the transfer rumor?", "es": "¿Qué opinas de ese rumor de fichaje?", "es_short": "¿Qué opinas del fichaje?", "desc_zh": "轉會窗期間（移籍市場・移籍ウィンドウ）與日本球友聊補強八卦的常用句。", "desc_jp": "台湾の現場では「你怎麼看這筆轉會傳聞？」、英語で「What do you think about the transfer rumor?」、スペイン語で「¿Qué opinas de ese rumor de fichaje?」と言います。"}, {"id": 245, "cat_zh": "練球生活與球隊日常", "cat_jp": "練習生活・チーム日常会話", "tag_zh": "球隊日常", "tag_jp": "チーム日常", "jp": "よろしくお願いします！／お疲れ様でした！", "kana": "よろしくおねがいします！／おつかれさまでした！", "romaji": "Yoroshiku onegaishimasu! / Otsukaresama deshita!", "zh": "請多指教！／辛苦了！", "pinyin": "Qǐng duō zhǐjiào! / Xīnkǔ le!", "bopomofo": "ㄑㄧㄥˇ ㄉㄨㄛ ㄓˇ ㄐㄧㄠˋ ／ ㄒㄧㄣ ㄎㄨˇ ㄌㄜ˙", "en": "Greetings before/after training", "es": "¡Mucho gusto! / ¡Buen trabajo hoy!", "es_short": "¡Mucho gusto! ¡Buen trabajo!", "desc_zh": "練球與比賽前後最基本的禮貌問候。日本球員在台說「請多指教」、台灣球員說「よろしくお願いします」能迅速拉近距離。", "desc_jp": "練習・試合前後の基本挨拶。台湾のチームメイトに「請多指教（チンドゥオズージャオ）」「辛苦了（シンクーラ）」と言うと喜ばれます。"}, {"id": 246, "cat_zh": "練球生活與球隊日常", "cat_jp": "練習生活・チーム日常会話", "tag_zh": "球隊日常", "tag_jp": "チーム日常", "jp": "集合！／アップ始めよう！／ダウン（ストレッチ）しよう！", "kana": "しゅうごう！／あっぷはじめよう！／だうんしよう！", "romaji": "Shūgō! / Appu hajimeyō! / Daun shiyō!", "zh": "集合！／開始熱身！／拉筋收操！", "pinyin": "Jíhé! / Kāishǐ rèshēn! / Lājīn shōucāo!", "bopomofo": "ㄐㄧˊ ㄏㄜˊ ／ ㄎㄞ ㄕˇ ㄖㄜˋ ㄕㄣ ／ ㄌㄚ ㄐㄧㄣ ㄕㄡ ㄘㄠ", "en": "Gather / Warm-up / Cool-down", "es": "¡A reunirnos! / ¡A calentar! / ¡A estirar!", "es_short": "¡A calentar! ¡A estirar!", "desc_zh": "訓練開始集合（集合）、熱身（熱身）與結束後伸展收操（拉筋收操）的常用指令。", "desc_jp": "練習前の集合は「集合」、ウォーミングアップは「熱身（ラーシェン）」、練習後のストレッチは「拉筋收操（ラージン・ショウツァオ）」と言います。"}, {"id": 247, "cat_zh": "練球生活與球隊日常", "cat_jp": "練習生活・チーム日常会話", "tag_zh": "球隊日常", "tag_jp": "チーム日常", "jp": "飲水タイム（給水休憩）！／水分補給しよう！", "kana": "いんすいたいむ！／すいぶんほきゅうしよう！", "romaji": "Insui taimu! / Suibun hokyū shiyō!", "zh": "喝水休息！／補充水分！", "pinyin": "Hēshuǐ xiūxí! / Bǔchōng shuǐfèn!", "bopomofo": "ㄏㄜ ㄕㄨㄟˇ ㄒㄧㄡ ㄒㄧˊ ／ ㄅㄨˇ ㄔㄨㄥ ㄕㄨㄟˇ ㄈㄣˋ", "en": "Water break / Hydration", "es": "¡Pausa para hidratarse! ¡Tomen agua!", "es_short": "¡Pausa para agua!", "desc_zh": "台灣氣候濕熱，訓練與比賽中常安排喝水時間（喝水休息）。", "desc_jp": "台湾は気温・湿度が高いため練習中の給水タイムが頻繁にあります。「喝水休息（ハーシュイ・シウシー）」と言います。"}, {"id": 248, "cat_zh": "練球生活與球隊日常", "cat_jp": "練習生活・チーム日常会話", "tag_zh": "球隊日常", "tag_jp": "チーム日常", "jp": "足がつった！／怪我をした！／交代したい！", "kana": "あしがつった！／けがをした！／こうたいしたい！", "romaji": "Ashi ga tsutta! / Kega o shita! / Kōtai shitai!", "zh": "我抽筋了！／我受傷了！／我要換人！", "pinyin": "Wǒ chōujīn le! / Wǒ shòushāng le! / Wǒ yào huànrén!", "bopomofo": "ㄨㄛˇ ㄔㄡ ㄐㄧㄣ ㄌㄜ˙ ／ ㄨㄛˇ ㄕㄡˋ ㄕㄤ ㄌㄜ˙ ／ ㄨㄛˇ ㄧㄠˋ ㄏㄨㄢˋ ㄖㄣˊ", "en": "Cramp / Injured / Substitution", "es": "¡Me dio un calambre! / ¡Me lesioné! / ¡Cambio!", "es_short": "¡Calambre! ¡Quiero cambio!", "desc_zh": "比賽中身體不適或抽筋（抽筋）需請求換人（換人）時的緊急表達。", "desc_jp": "試合中に足がつった時は「我抽筋了（ウォ・チョウジンラ）」、交代を求める時は「我要換人（ウォ・ヤオ・ホワンレン）」と伝えます。"}, {"id": 249, "cat_zh": "練球生活與球隊日常", "cat_jp": "練習生活・チーム日常会話", "tag_zh": "球隊日常", "tag_jp": "チーム日常", "jp": "今日の練習は何時から？／グラウンドはどこ？", "kana": "きょうのれんしゅうは なんじから？／ぐらうんどはどこ？", "romaji": "Kyō no renshū wa nanji kara? / Guraundo wa doko?", "zh": "今天練球幾點開始？／球場在哪裡？", "pinyin": "Jīntiān liànqiú jǐdiǎn kāishǐ? / Qiúchǎng zài nǎlǐ?", "bopomofo": "ㄐㄧㄣ ㄊㄧㄢ ㄌㄧㄢˋ ㄑㄧㄡˊ ㄐㄧˇ ㄉㄧㄢˇ ㄎㄞ ㄕˇ ／ ㄑㄧㄡˊ ㄔㄤˇ ㄗㄞˋ ㄋㄚˇ ㄌㄧˇ", "en": "What time is training? / Where is the pitch?", "es": "¿A qué hora empieza el entrenamiento hoy?", "es_short": "¿A qué hora entrenamos hoy?", "desc_zh": "在球隊 LINE 群組確認訓練時間與集合球場（球場／人工草皮場）的實用問句。", "desc_jp": "チームのLINEグループで練習時間やグラウンドの場所を確認する時の定番フレーズです。"}, {"id": 250, "cat_zh": "練球生活與球隊日常", "cat_jp": "練習生活・チーム日常会話", "tag_zh": "球隊日常", "tag_jp": "チーム日常", "jp": "ビブス着て！／何色チーム？", "kana": "びぶすきて！／なにいろちーむ？", "romaji": "Bibusu kite! / Naniiro chīmu?", "zh": "穿分隊背心！／我是哪一色的？", "pinyin": "Chuān fēnduì bèixīn! / Wǒ shì nǎ yīsè de?", "bopomofo": "ㄔㄨㄢ ㄈㄣ ㄉㄨㄟˋ ㄅㄟˋ ㄒㄧㄣ ／ ㄨㄛˇ ㄕˋ ㄋㄚˇ ㄧ ㄙㄜˋ ㄉㄜ˙", "en": "Put on bibs / Which color team?", "es": "¡Ponte el peto! / ¿De qué color somos?", "es_short": "¡Ponte el peto!", "desc_zh": "分組對抗（分組對抗／打比賽）前確認自己穿哪種顏色的訓練背心（分隊背心）。", "desc_jp": "紅白戦（ミニゲーム）の前にビブス（分隊背心）の色を確認する時に使います。"}, {"id": 251, "cat_zh": "生活用語與球隊社交", "cat_jp": "日常会話・食事・交通・チーム交流", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "はじめまして！〇〇と言います。サッカーが大好きです。", "kana": "はじめまして！〇〇といいます。さっかーがだいすきです。", "romaji": "Hajimemashite! 〇〇 to iimasu. Sakkā ga daisuki desu.", "zh": "你好！我叫〇〇，我非常喜歡踢足球。", "pinyin": "Nǐ hǎo! Wǒ jiào 〇〇, wǒ fēicháng xǐhuān tī zúqiú.", "bopomofo": "ㄋㄧˇ ㄏㄠˇ！ ㄨㄛˇ ㄐㄧㄠˋ 〇〇", "en": "Nice to meet you! My name is 〇〇. I love playing soccer.", "es": "¡Mucho gusto! Me llamo 〇〇. Me encanta jugar al fútbol.", "es_short": "¡Mucho gusto! Me llamo 〇〇. Me encanta jugar al fútbol.", "desc_zh": "加入新球隊、認識各國球友時最實用的四語自我介紹句型。", "desc_jp": "新しいチームや国際交流で自己紹介する時の定番フレーズです。"}, {"id": 252, "cat_zh": "生活用語與球隊社交", "cat_jp": "日常会話・食事・交通・チーム交流", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "ありがとうございます！／すみません、お願いします。", "kana": "ありがとうございます！／すみません、おねがいします。", "romaji": "Arigatō gozaimasu! / Sumimasen, onegaishimasu.", "zh": "謝謝你！／不好意思，麻煩你了。", "pinyin": "Xièxie nǐ! / Bù hǎoyìsi, máfan nǐ le.", "bopomofo": "ㄒㄧㄝˋ ㄒㄧㄝ˙ ㄋㄧˇ ／ ㄅㄨˋ ㄏㄠˇ ㄧˋ ㄙ˙", "en": "Thank you very much! / Excuse me, please.", "es": "¡Muchas gracias! / Disculpa, por favor.", "es_short": "¡Muchas gracias! / Disculpa, por favor.", "desc_zh": "無論在台灣、日本或歐美球場內外都最常使用的禮貌感謝與請託用語。", "desc_jp": "台湾・日本・英語圏・スペイン語圏のどこでも毎日使う基本の感謝とお願いです。"}, {"id": 253, "cat_zh": "生活用語與球隊社交", "cat_jp": "日常会話・食事・交通・チーム交流", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "練習のあと、一緒にご飯食べに行かない？", "kana": "れんしゅうのあと、いっしょにごはんたべにいかない？", "romaji": "Renshū no ato, issho ni gohan tabe ni ikanai?", "zh": "練完球之後，要不要一起去吃飯？", "pinyin": "Liàn wán qiú zhīhòu, yàobúyào yìqǐ qù chīfàn?", "bopomofo": "ㄌㄧㄢˋ ㄨㄢˊ ㄑㄧㄡˊ ㄓ ㄏㄡˋ，ㄧㄠˋ ㄅㄨˊ ㄧㄠˋ ㄧˋ ㄑㄧˇ ㄑㄩˋ ㄔ ㄈㄢˋ", "en": "Do you want to grab something to eat together after practice?", "es": "¿Vamos a comer algo juntos después del entrenamiento?", "es_short": "¿Vamos a comer algo juntos después del entrenamiento?", "desc_zh": "練球或賽後約隊友聚餐（台灣熱炒、拉麵、牛肉麵或宵夜）最自然的邀約句。", "desc_jp": "練習や試合の後にチームメイトを食事に誘う時の自然な表現です。"}, {"id": 254, "cat_zh": "生活用語與球隊社交", "cat_jp": "日常会話・食事・交通・チーム交流", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "お会計をお願いします。／割り勘にしよう！", "kana": "おかいけいをおねがいします。／わりかんにしよう！", "romaji": "Okaikei o onegaishimasu. / Warikan ni shiyō!", "zh": "麻煩幫我結帳。／我們各付各的（AA制）！", "pinyin": "Máfan bāng wǒ jiézhàng. / Wǒmen gè fù gè de!", "bopomofo": "ㄇㄚˊ ㄈㄢˊ ㄅㄤ ㄨㄛˇ ㄐㄧㄝˊ ㄓㄤˋ ／ ㄍㄜˋ ㄈㄨˋ ㄍㄜˋ ㄉㄜ˙", "en": "Check, please. / Let's split the bill!", "es": "La cuenta, por favor. / ¡Pagamos a medias!", "es_short": "La cuenta, por favor. / ¡Pagamos a medias!", "desc_zh": "餐廳用餐結帳與隊友分攤餐費（AA制／各付各的）的實用生活句。", "desc_jp": "レストランでお会計をする時や、仲間と割り勘にする時のフレーズです。"}, {"id": 255, "cat_zh": "生活用語與球隊社交", "cat_jp": "日常会話・食事・交通・チーム交流", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "微糖・少氷でお願いします。（タピオカ・お茶の注文）", "kana": "びとう・しょうひょうでおねがいします。", "romaji": "Bitō, shōhyō de onegaishimasu.", "zh": "我要微糖、少冰，謝謝！", "pinyin": "Wǒ yào wéitáng, shǎobīng, xièxie!", "bopomofo": "ㄨㄛˇ ㄧㄠˋ ㄨㄟˊ ㄊㄤˊ、ㄕㄠˇ ㄅㄧㄥ", "en": "Less sugar and less ice, please!", "es": "Con poca azúcar y poco hielo, por favor.", "es_short": "Con poca azúcar y poco hielo, por favor.", "desc_zh": "在台灣手搖飲料店點餐必備口訣（無糖 Wútáng、微糖 Wéitáng、半糖 Bàntáng；去冰 Qùbīng、少冰 Shǎobīng）。", "desc_jp": "台湾のドリンクスタンド（手搖飲）で甘さと氷の量を指定する必須フレーズです。"}, {"id": 256, "cat_zh": "生活用語與球隊社交", "cat_jp": "日常会話・食事・交通・チーム交流", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "辛いものは大丈夫？／パクチーは抜いてください。", "kana": "からいものはだいじょうぶ？／ぱくちーはぬいてください。", "romaji": "Karai mono wa daijōbu? / Pakuchī wa nuite kudasai.", "zh": "你敢吃辣嗎？／請不要加香菜。", "pinyin": "Nǐ gǎn chī là ma? / Qǐng búyào jiā xiāngcài.", "bopomofo": "ㄋㄧˇ ㄍㄢˇ ㄔ ㄌㄚˋ ㄇㄚ˙ ／ ㄅㄨˊ ㄧㄠˋ ㄐㄧㄚ ㄒㄧㄤ ㄘㄞˋ", "en": "Can you eat spicy food? / No cilantro, please.", "es": "¿Puedes comer picante? / Sin cilantro, por favor.", "es_short": "¿Puedes comer picante? / Sin cilantro, por favor.", "desc_zh": "在台灣吃牛肉麵、小吃或與外國隊友點餐時確認辣度與香菜（パクチー／Cilantro／Cilantro）的超實用生活句。", "desc_jp": "台湾グルメや海外遠征の食事で、辛さやパクチー（香菜）の有無を伝える重要な表現です。"}, {"id": 257, "cat_zh": "生活用語與球隊社交", "cat_jp": "日常会話・食事・交通・チーム交流", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "一番近い駅（MRT）はどこですか？", "kana": "いちばんちかいえきはどこですか？", "romaji": "Ichiban chikai eki wa doko desu ka?", "zh": "請問最近的捷運站（車站）在哪裡？", "pinyin": "Qǐngwèn zuìjìn de jiéyùnzhàn zài nǎlǐ?", "bopomofo": "ㄗㄨㄟˋ ㄐㄧㄣˋ ㄉㄜ˙ ㄐㄧㄝˊ ㄩㄣˋ ㄓㄢˋ ㄗㄞˋ ㄋㄚˇ ㄌㄧˇ", "en": "Where is the nearest subway / MRT station?", "es": "¿Dónde está la estación de metro más cercana?", "es_short": "¿Dónde está la estación de metro más cercana?", "desc_zh": "前往球場練球或客場比賽搭捷運（MRT／電車／Metro）問路必備。", "desc_jp": "グラウンドへの移動で最寄りのMRT（捷運）や駅を尋ねる時の表現です。"}, {"id": 258, "cat_zh": "生活用語與球隊社交", "cat_jp": "日常会話・食事・交通・チーム交流", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "すみません、この住所（球場）までお願いします。", "kana": "すみません、このじゅうしょまでおねがいします。", "romaji": "Sumimasen, kono jūsho made onegaishimasu.", "zh": "不好意思，麻煩載我到這個地址（球場）。", "pinyin": "Bù hǎoyìsi, máfan zài wǒ dào zhège dìzhǐ.", "bopomofo": "ㄇㄚˊ ㄈㄢˊ ㄗㄞˋ ㄨㄛˇ ㄉㄠˋ ㄓㄜˋ ㄍㄜ˙ ㄉㄧˋ ㄓˇ", "en": "Excuse me, please take me to this address.", "es": "Disculpe, lléveme a esta dirección, por favor.", "es_short": "Disculpe, lléveme a esta dirección, por favor.", "desc_zh": "搭計程車趕去比賽場地時，出示手機地圖並對司機說的標準句型。", "desc_jp": "タクシーで試合会場へ向かう時、スマホの地図を見せながら運転手に伝えるフレーズです。"}, {"id": 259, "cat_zh": "生活用語與球隊社交", "cat_jp": "日常会話・食事・交通・チーム交流", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "コンビニで水とスポーツドリンクを買ってくるね。", "kana": "こんびにでみずとすぽーつどりんくをかってくるね。", "romaji": "Konbini de mizu to supōtsu dorinku o katte kuru ne.", "zh": "我去便利商店買水和運動飲料喔。", "pinyin": "Wǒ qù biànlì shāngdiàn mǎi shuǐ hé yùndòng yǐnliào o.", "bopomofo": "ㄑㄩˋ ㄅㄧㄢˋ ㄌㄧˋ ㄕㄤ ㄉㄧㄢˋ ㄇㄞˇ ㄕㄨㄟˇ ㄏㄜˊ ㄩㄣˋ ㄉㄨㄥˋ ㄧㄣˇ ㄌㄧㄠˋ", "en": "I'm going to the convenience store to buy water and a sports drink.", "es": "Voy a la tienda a comprar agua y una bebida isotónica.", "es_short": "Voy a la tienda a comprar agua y una bebida isotónica.", "desc_zh": "賽前補給買礦泉水、運動飲料（寶礦力／舒跑）或香蕉補充能量的日常對話。", "desc_jp": "試合前にコンビニで水やスポーツドリンク（ポカリ・舒跑など）を買いに行く時の表現です。"}, {"id": 260, "cat_zh": "生活用語與球隊社交", "cat_jp": "日常会話・食事・交通・チーム交流", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "今日はすごく暑かったね！／雨が降ってきた！", "kana": "きょうはすごくあつかったね！／あめがふってきた！", "romaji": "Kyō wa sugoku atsukatta ne! / Ame ga futte kita!", "zh": "今天真的好熱喔！／開始下雨了！", "pinyin": "Jīntiān zhēnde hǎo rè o! / Kāishǐ xiàyǔ le!", "bopomofo": "ㄐㄧㄣ ㄊㄧㄢ ㄓㄣ ㄉㄜ˙ ㄏㄠˇ ㄖㄜˋ ／ ㄎㄞ ㄕˇ ㄒㄧㄚˋ ㄩˇ ㄌㄜ˙", "en": "It was super hot today! / It's starting to rain!", "es": "¡Hizo muchísimo calor hoy! / ¡Empezó a llover!", "es_short": "¡Hizo muchísimo calor hoy! / ¡Empezó a llover!", "desc_zh": "台灣夏季悶熱或午後雷陣雨時，在球場邊與隊友寒暄的天氣用語。", "desc_jp": "台湾の蒸し暑い日やスコール（午後雷陣雨）の時にチームメイトと交わす天気の会話です。"}, {"id": 261, "cat_zh": "生活用語與球隊社交", "cat_jp": "日常会話・食事・交通・チーム交流", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "写真（動画）を一緒に撮ってもいいですか？", "kana": "しゃしんをいっしょにとってもいいですか？", "romaji": "Shashin o issho ni totte mo ii desu ka?", "zh": "請問可以一起拍張照（錄影）嗎？", "pinyin": "Qǐngwèn kěyǐ yìqǐ pāi zhāng zhào ma?", "bopomofo": "ㄎㄜˇ ㄧˇ ㄧˋ ㄑㄧˇ ㄆㄞ ㄓㄤ ㄓㄠˋ ㄇㄚ˙", "en": "Can we take a photo together?", "es": "¿Nos podemos tomar una foto juntos?", "es_short": "¿Nos podemos tomar una foto juntos?", "desc_zh": "台日足球交流賽後合影留念或請工作人員幫忙拍照的常用句。", "desc_jp": "交流試合やイベントの後に記念写真を一緒に撮る時のお願いフレーズです。"}, {"id": 262, "cat_zh": "生活用語與球隊社交", "cat_jp": "日常会話・食事・交通・チーム交流", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "LINE（インスタ）交換しよう！", "kana": "らいん（いんすた）こうかんしよう！", "romaji": "Rain (Insuta) kōkan shiyō!", "zh": "我們交換 LINE（IG）吧！", "pinyin": "Wǒmen jiāohuàn LINE (IG) ba!", "bopomofo": "ㄨㄛˇ ㄇㄣ˙ ㄐㄧㄠ ㄏㄨㄢˋ LINE ba", "en": "Let's exchange LINE / Instagram!", "es": "¡Intercambiemos LINE o Instagram!", "es_short": "¡Intercambiemos LINE o Instagram!", "desc_zh": "台灣與日本最通用的通訊軟體都是 LINE，歐美與拉丁球員則常用 Instagram 或 WhatsApp。", "desc_jp": "台湾でも日本と同じくLINEが主流です。欧米・南米選手とはInstagramやWhatsAppもよく使います。"}, {"id": 263, "cat_zh": "生活用語與球隊社交", "cat_jp": "日常会話・食事・交通・チーム交流", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "ちょっと遅れます！今向かっています。", "kana": "ちょっとおくれます！いまむかっています。", "romaji": "Chotto okuremasu! Ima mukatte imasu.", "zh": "我會稍微晚到一點！現在正在路上了。", "pinyin": "Wǒ huì shāowéi wǎndào yìdiǎn! Xiànzài zài lùshàng le.", "bopomofo": "ㄨㄛˇ ㄏㄨㄟˋ ㄕㄠ ㄨㄟˊ ㄨㄢˇ ㄉㄠˋ ㄧ ㄉㄧㄢˇ", "en": "I'll be a little late! I'm on my way now.", "es": "¡Voy a llegar un poco tarde! Ya voy en camino.", "es_short": "¡Voy a llegar un poco tarde! Ya voy en camino.", "desc_zh": "交通塞車或趕車時在球隊群組回報行蹤的必備訊息。", "desc_jp": "渋滞や電車の遅延で練習に少し遅れる時、チームLINEに送る定番メッセージです。"}, {"id": 264, "cat_zh": "生活用語與球隊社交", "cat_jp": "日常会話・食事・交通・チーム交流", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "筋肉痛がすごい！／アイシングしよう。", "kana": "きんにくつうがすごい！／あいしんぐしよう。", "romaji": "Kinnikutsū ga sugoi! / Aishingu shiyō.", "zh": "肌肉痠痛好嚴重！／趕快冰敷一下。", "pinyin": "Jīròu suāntòng hǎo yánzhòng! / Gǎnkuài bīngfū yíxià.", "bopomofo": "ㄐㄧ ㄖㄡˋ ㄙㄨㄢ ㄊㄨㄥˋ ／ ㄅㄧㄥ ㄈㄨ", "en": "My muscles are super sore! / Let's ice it.", "es": "¡Tengo muchas agujetas! / Pongamos hielo.", "es_short": "¡Tengo muchas agujetas! / Pongamos hielo.", "desc_zh": "高強度比賽隔天聊身體恢復、肌肉痠痛（鐵腿）與冰敷護理的日常對話。", "desc_jp": "ハードな試合の翌日に筋肉痛やアイシング（リカバリー）について話す時の表現です。"}, {"id": 265, "cat_zh": "超商超市與購物會話", "cat_jp": "コンビニ・スーパー・買い物", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "袋はいりません。／マイバッグを持っています。", "kana": "ふくろはいりません。／まいばっぐをもっています。", "romaji": "Fukuro wa irimasen. / Mai baggu o motte imasu.", "zh": "不用袋子，謝謝。／我有自備購物袋。", "pinyin": "Búyòng dàizi, xièxie. / Wǒ yǒu zìbèi gòuwùdài.", "bopomofo": "ㄅㄨˊ ㄩㄥˋ ㄉㄞˋ ㄗ˙，ㄒㄧㄝˋ ㄒㄧㄝ˙", "en": "No bag needed, thanks. / I have my own bag.", "es": "No necesito bolsa, gracias. / Traigo mi propia bolsa.", "es_short": "No necesito bolsa.", "desc_zh": "日本與台灣超商、超市結帳時店員一定會問「レジ袋はお付けしますか？（需要袋子嗎？）」，最實用的標準回答。", "desc_jp": "コンビニやスーパーのレジで「袋は必要ですか？」と聞かれた時の定番フレーズです。"}, {"id": 266, "cat_zh": "超商超市與購物會話", "cat_jp": "コンビニ・スーパー・買い物", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "温めてください。／お箸（スプーン）をください。", "kana": "あたためてください。／おはし（すぷーん）をください。", "romaji": "Atatamete kudasai. / Ohashi (Supūn) o kudasai.", "zh": "請幫我微波加熱。／請給我筷子（湯匙）。", "pinyin": "Qǐng bāng wǒ wéibō jiārè. / Qǐng gěi wǒ kuàizi (tāngchí).", "bopomofo": "ㄑㄧㄥˇ ㄅㄤ ㄨㄛˇ ㄨㄟˊ ㄅㄛ ㄐㄧㄚ ㄖㄜˋ", "en": "Please heat this up. / Chopsticks (a spoon), please.", "es": "Caliente esto por favor. / Palillos (una cuchara), por favor.", "es_short": "Caliente esto por favor.", "desc_zh": "在便利商店買便當或微波食品時，請店員加熱並索取餐具的常用句。", "desc_jp": "コンビニでお弁当を買った時、電子レンジでの温めとお箸・スプーンをお願いする表現です。"}, {"id": 267, "cat_zh": "超商超市與購物會話", "cat_jp": "コンビニ・スーパー・買い物", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "ポイントカードは持っていません。／電子マネー（ICカード）で払います。", "kana": "ぽいんとかーどはもっていません。／でんしまねーではらいます。", "romaji": "Pointo kādo wa motte imasen. / Denshi manē de haraimasu.", "zh": "我沒有集點卡。／我要用悠遊卡（電子支付）結帳。", "pinyin": "Wǒ méiyǒu jídiǎnkǎ. / Wǒ yào yòng yōuyóukǎ jiézhàng.", "bopomofo": "ㄨㄛˇ ㄇㄟˊ ㄧㄡˇ ㄐㄧˊ ㄉㄧㄢˇ ㄎㄚˇ", "en": "I don't have a point card. / I'll pay by IC card (mobile payment).", "es": "No tengo tarjeta de puntos. / Pago con tarjeta sin contacto.", "es_short": "Pago con tarjeta.", "desc_zh": "日本超商店員常問「ポイントカードはお持ちですか？」，可輕鬆回答沒有並指定付款方式（Suica / 悠遊卡 / Apple Pay）。", "desc_jp": "レジでポイントカードの有無を聞かれた時の返答と、交通系IC・電子マネー払いの表現です。"}, {"id": 268, "cat_zh": "超商超市與購物會話", "cat_jp": "コンビニ・スーパー・買い物", "tag_zh": "生活單字", "tag_jp": "生活単語", "jp": "半額（はんがく）／割引（わりびき）／賞味期限", "kana": "はんがく／わりびき／しょうみきげん", "romaji": "Hangaku / Waribiki / Shōmikigen", "zh": "半價（五折）／打折優惠／賞味期限（保存期限）", "pinyin": "Bànjià / Dǎzhé yōuhuì / Shǎngwèi qíxiàn", "bopomofo": "ㄅㄢˋ ㄐㄧㄚˋ ／ ㄉㄚˇ ㄓㄜˊ ／ ㄅㄠˇ ㄘㄨㄣˊ ㄑㄧˊ ㄒㄧㄢˋ", "en": "Half price (50% off) / Discount / Best-before date", "es": "Mitad de precio / Descuento / Fecha de caducidad", "es_short": "Mitad de precio / Descuento", "desc_zh": "晚上逛日本超市或台灣全聯、超商搶「友善時光／半價貼紙」必認的關鍵漢字單字。", "desc_jp": "夜のスーパーで割引シール（半額・○％引き）や賞味期限・消費期限を確認する時の重要単語です。"}, {"id": 269, "cat_zh": "超商超市與購物會話", "cat_jp": "コンビニ・スーパー・買い物", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "セルフレジ／レシート（領収書）", "kana": "せるふれじ／れしーと（りょうしゅうしょ）", "romaji": "Serufu reji / Reshīto (Ryōshūsho)", "zh": "自助結帳機／發票・收據（統編收據）", "pinyin": "Zìzhù jiézhàngjī / Fāpiào・Shōujù", "bopomofo": "ㄗˋ ㄓㄨˋ ㄐㄧㄝˊ ㄓㄤˋ ㄐㄧ ／ ㄈㄚ ㄆㄧㄠˋ", "en": "Self-checkout / Receipt", "es": "Caja de autopago / Recibo (Ticket)", "es_short": "Caja de autopago / Recibo", "desc_zh": "結帳時選擇自助結帳機（セルフレジ）或索取收據、統一發票（レシート）。", "desc_jp": "セルフレジでの会計や、レシート・領収書をもらう時に使う基本単語です。"}, {"id": 270, "cat_zh": "超商超市與購物會話", "cat_jp": "コンビニ・スーパー・買い物", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "試着してもいいですか？／もう少し大きいサイズはありますか？", "kana": "しちゃくしてもいいですか？／もうすこしおおきいさいずはありますか？", "romaji": "Shichaku shite mo ii desu ka? / Mō sukoshi ōkii saizu wa arimasu ka?", "zh": "請問可以試穿嗎？／有大一點的尺寸嗎？", "pinyin": "Qǐngwèn kěyǐ shìchuān ma? / Yǒu dà yìdiǎn de chǐcùn ma?", "bopomofo": "ㄎㄜˇ ㄧˇ ㄕˋ ㄔㄨㄢ ㄇㄚ˙ ／ ㄉㄚˋ ㄧ ㄉㄧㄢˇ ㄉㄜ˙ ㄔˇ ㄘㄨㄣˋ", "en": "Can I try this on? / Do you have a slightly larger size?", "es": "¿Me lo puedo probar? / ¿Tiene una talla más grande?", "es_short": "¿Me lo puedo probar?", "desc_zh": "在運動用品店（如 KAMO、ABC-MART）買球衣、運動服或試穿球鞋時必問的兩句話。", "desc_jp": "スポーツショップやアパレル店でウェアやシューズを試着・サイズ確認する時の定番表現です。"}, {"id": 271, "cat_zh": "超商超市與購物會話", "cat_jp": "コンビニ・スーパー・買い物", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "免税（タックスフリー）はできますか？", "kana": "めんぜい（たっくすふりー）はできますか？", "romaji": "Menzei (Takkusu furī) wa dekimasu ka?", "zh": "請問可以辦理退稅（免稅）嗎？", "pinyin": "Qǐngwèn kěyǐ bànlǐ tuìshuì ma?", "bopomofo": "ㄎㄜˇ ㄧˇ ㄅㄢˋ ㄌㄧˇ ㄊㄨㄟˋ ㄕㄨㄟˋ ㄇㄚ˙", "en": "Is tax-free shopping available?", "es": "¿Se puede hacer compra libre de impuestos (Tax-free)?", "es_short": "¿Hay Tax-free?", "desc_zh": "赴日旅遊或外國旅客在台日百貨、運動用品店購物時詢問退稅服務（記得帶護照 パスポート）。", "desc_jp": "海外旅行や免税対応店舗でタックスフリー手続きができるか確認する時の表現です。"}, {"id": 272, "cat_zh": "餐廳點餐與飲食文化", "cat_jp": "レストラン・居酒屋・食事表現", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "おすすめは何ですか？／これと同じものをください。", "kana": "おすすめはなんですか？／これとおなじものをください。", "romaji": "Osusume wa nan desu ka? / Kore to onaji mono o kudasai.", "zh": "請問招牌推薦是什麼？／請給我跟這個一樣的。", "pinyin": "Qǐngwèn zhāopái tuījiàn shì shénme? / Qǐng gěi wǒ gēn zhège yíyàng de.", "bopomofo": "ㄓㄠ ㄆㄞˊ ㄊㄨㄟ ㄐㄧㄢˋ ㄕˋ ㄕㄣˊ ㄇㄜ˙", "en": "What do you recommend? / I'll have the same as this, please.", "es": "¿Qué me recomienda? / Deme lo mismo que esto, por favor.", "es_short": "¿Qué me recomienda?", "desc_zh": "看不懂菜單時請店員推薦（おすすめ），或指著鄰桌／隊友的餐點點一樣的，超級實用！", "desc_jp": "メニュー選びに迷った時や、仲間と同じ料理を注文する時にそのまま使える表現です。"}, {"id": 273, "cat_zh": "餐廳點餐與飲食文化", "cat_jp": "レストラン・居酒屋・食事表現", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "とりあえず生ビール（ソフトドリンク）で！／乾杯！", "kana": "とりあえずなまびーるで！／かんぱい！", "romaji": "Toriaezu namabīru de! / Kanpai!", "zh": "總之先來杯生啤酒（無酒精飲料）吧！／乾杯！", "pinyin": "Zǒngzhī xiān lái bēi shēngpíjiǔ (yǐnliào) ba! / Gānbēi!", "bopomofo": "ㄒㄧㄢ ㄌㄞˊ ㄅㄟ ㄕㄥ ㄆㄧˊ ㄐㄧㄡˇ ／ ㄍㄢ ㄅㄟ", "en": "Let's start with draft beer (soft drinks)! / Cheers!", "es": "¡Para empezar, una cerveza de barril (refresco)! / ¡Salud!", "es_short": "¡Para empezar, una cerveza! / ¡Salud!", "desc_zh": "日本居酒屋慶功宴經典開場白「とりあえず生で！（先來杯生啤）」與四語乾杯喊聲（乾杯／乾杯／Cheers／Salud）。", "desc_jp": "日本の居酒屋や打ち上げの定番「とりあえず生で！」と乾杯のフレーズです。"}, {"id": 274, "cat_zh": "餐廳點餐與飲食文化", "cat_jp": "レストラン・居酒屋・食事表現", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "いただきます！／ごちそうさまでした！すごく美味しかったです！", "kana": "いただきます！／ごちそうさまでした！すごくおいしかったです！", "romaji": "Itadakimasu! / Gochisōsama deshita! Sugoku oishikatta desu!", "zh": "我要開動了！／謝謝招待，我吃飽了！真的非常好吃！", "pinyin": "Wǒ yào kāidòng le! / Xièxie zhāodài! Zhēnde fēicháng hǎochī!", "bopomofo": "ㄨㄛˇ ㄧㄠˋ ㄎㄞ ㄉㄨㄥˋ ㄌㄜ˙ ／ ㄈㄟ ㄔㄤˊ ㄏㄠˇ ㄔ", "en": "Let's eat! / Thank you for the meal! It was delicious!", "es": "¡Buen provecho! / ¡Muchas gracias por la comida, estuvo delicioso!", "es_short": "¡Estuvo delicioso!", "desc_zh": "日本飲食文化最重要的餐前「いただきます」與餐後「ごちそうさまでした」，搭配讚美「好吃（美味しい）」。", "desc_jp": "日本の食文化に欠かせない食前・食後の挨拶と「美味しかった！」を伝える表現です。"}, {"id": 275, "cat_zh": "餐廳點餐與飲食文化", "cat_jp": "レストラン・居酒屋・食事表現", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "お水（お冷）をいただけますか？／大盛りでお願いします。", "kana": "おみず（おひや）をいただけますか？／おおもりでおねがいします。", "romaji": "Omizu (Ohiya) o itadakemasu ka? / Ōmori de onegaishimasu.", "zh": "請問可以給我一杯水嗎？／請幫我加大份量（大碗）。", "pinyin": "Qǐngwèn kěyǐ gěi wǒ yìbēi shuǐ ma? / Qǐng bāng wǒ jiādà fènliàng.", "bopomofo": "ㄍㄟˇ ㄨㄛˇ ㄧ ㄅㄟ ㄕㄨㄟˇ ／ ㄐㄧㄚ ㄉㄚˋ ㄈㄣˋ ㄌㄧㄤˋ", "en": "Could I have some water, please? / Large portion, please.", "es": "¿Me puede traer agua, por favor? / Ración grande, por favor.", "es_short": "¿Me trae agua? / Ración grande.", "desc_zh": "運動員食量大！在日本拉麵店或定食店點「大盛り（加大份量）」或向店員要冰水（お冷）必備。", "desc_jp": "運動後の食事でご飯や麺を「大盛り」にしたい時や、お水（お冷）をもらう時の表現です。"}, {"id": 276, "cat_zh": "餐廳點餐與飲食文化", "cat_jp": "レストラン・居酒屋・食事表現", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "テイクアウト（持ち帰り）で。／店内で食べます。", "kana": "ていくあうと（もちかえり）で。／てんないでたべます。", "romaji": "Teikuauto (Mochikaeri) de. / Tennai de tabemasu.", "zh": "我要外帶。／我要內用（在店裡吃）。", "pinyin": "Wǒ yào wàidài. / Wǒ yào nèiyòng.", "bopomofo": "ㄨㄛˇ ㄧㄠˋ ㄨㄞˋ ㄉㄞˋ ／ ㄨㄛˇ ㄧㄠˋ ㄋㄟˋ ㄩㄥˋ", "en": "To go (Takeout), please. / For here (Dine-in).", "es": "Para llevar, por favor. / Para tomar aquí.", "es_short": "Para llevar / Para aquí.", "desc_zh": "在速食店、咖啡廳或便當店點餐時，店員必問內用或外帶（日本外帶稅率 8%、內用 10%）。", "desc_jp": "カフェやファストフード店で「店内利用か持ち帰りか」を聞かれた時の定番回答です。"}, {"id": 277, "cat_zh": "日常高頻動詞與口語反應", "cat_jp": "日常頻出動詞・相づち・リアクション", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "なるほど！／確かに！／その通り！", "kana": "なるほど！／たしかに！／そのとおり！", "romaji": "Naruhodo! / Tashika ni! / Sono tōri!", "zh": "原來如此！／確實沒錯！／說得對！", "pinyin": "Yuánlái rúcǐ! / Quèshí méicuò! / Shuō de duì!", "bopomofo": "ㄩㄢˊ ㄌㄞˊ ㄖㄨˊ ㄘˇ ／ ㄑㄩㄝˋ ㄕˊ ㄇㄟˊ ㄘㄨㄛˋ", "en": "I see! / That's true! / Exactly!", "es": "¡Ya veo! / ¡Es verdad! / ¡Exacto!", "es_short": "¡Ya veo! / ¡Exacto!", "desc_zh": "跟日本人聊天最重要的附和詞（相づち），聽懂對方講解戰術或生活話題時非常自然。", "desc_jp": "会話のテンポを良くする日本語の代表的な相づち表現です。"}, {"id": 278, "cat_zh": "日常高頻動詞與口語反應", "cat_jp": "日常頻出動詞・相づち・リアクション", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "マジで！？／本当ですか？／すごいね！", "kana": "まじで！？／ほんとうですか？／すごいね！", "romaji": "Maji de!? / Hontō desu ka? / Sugoi ne!", "zh": "真的假的！？／真的嗎？／好厲害喔！", "pinyin": "Zhēnde jiǎde!? / Zhēnde ma? / Hǎo lìhài o!", "bopomofo": "ㄓㄣ ㄉㄜ˙ ㄐㄧㄚˇ ㄉㄜ˙ ／ ㄏㄠˇ ㄌㄧˋ ㄏㄞˋ", "en": "Seriously?! / Really? / That's awesome!", "es": "¿En serio?! / ¿De verdad? / ¡Qué increíble!", "es_short": "¿En serio?! / ¡Qué increíble!", "desc_zh": "同輩朋友或球友之間表達驚訝（マジで！？）與讚嘆（すごいね！）最道地的口語反應。", "desc_jp": "友達やチームメイト同士で驚きや感心を伝える時のリアルな口語リアクションです。"}, {"id": 279, "cat_zh": "日常高頻動詞與口語反應", "cat_jp": "日常頻出動詞・相づち・リアクション", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "大丈夫です。／気にしないで！／問題ないよ。", "kana": "だいじょうぶです。／きにしないで！／もんだいないよ。", "romaji": "Daijōbu desu. / Ki ni shinaide! / Mondai nai yo.", "zh": "沒關係、不用了。／別放在心上！／沒問題喔。", "pinyin": "Méi guānxi, búyòng le. / Bié fàng zài xīnshàng! / Méi wèntí o.", "bopomofo": "ㄇㄟˊ ㄍㄨㄢ ㄒㄧˋ ／ ㄇㄟˊ ㄨㄣˋ ㄊㄧˊ", "en": "I'm fine / No thanks. / Don't worry about it! / No problem.", "es": "Estoy bien / No gracias. / ¡No te preocupes! / No hay problema.", "es_short": "No te preocupes / No hay problema.", "desc_zh": "日語萬用神詞「大丈夫（だいじょうぶ）」：既可表示「我沒事／沒問題」，在店裡也可禮貌婉拒「不用了，謝謝」。", "desc_jp": "「OK・問題ない」と「結構です（断り）」の両方に使える万能フレーズ「大丈夫」です。"}, {"id": 280, "cat_zh": "日常高頻動詞與口語反應", "cat_jp": "日常頻出動詞・相づち・リアクション", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "ちょっと待ってね。／今行くよ！／すぐ戻ります。", "kana": "ちょっとまってね。／いまいくよ！／すぐもどります。", "romaji": "Chotto matte ne. / Ima iku yo! / Sugu modorimasu.", "zh": "等我一下喔。／我現在過去！／我馬上回來。", "pinyin": "Děng wǒ yíxià o. / Wǒ xiànzài guòqù! / Wǒ mǎshàng huílái.", "bopomofo": "ㄉㄥˇ ㄨㄛˇ ㄧ ㄒㄧㄚˋ ／ ㄇㄚˇ ㄕㄤˋ ㄏㄨㄟˊ ㄌㄞˊ", "en": "Wait a second. / I'm coming now! / I'll be right back.", "es": "Espera un momento. / ¡Ya voy! / Vuelvo enseguida.", "es_short": "Espera un momento / ¡Ya voy!", "desc_zh": "日常相處、綁鞋帶、拿水瓶或暫時離開座位時每天都會用到的高頻短句。", "desc_jp": "日常生活や練習の合間に「ちょっと待って」「今行く」「すぐ戻る」と伝える必須フレーズです。"}, {"id": 281, "cat_zh": "日常高頻動詞與口語反應", "cat_jp": "日常頻出動詞・相づち・リアクション", "tag_zh": "生活單字", "tag_jp": "生活単語", "jp": "調べる／確認する／準備する／片付ける", "kana": "しらべる／かくにんする／じゅんびする／かたづける", "romaji": "Shiraberu / Kakunin suru / Junbi suru / Katazukeru", "zh": "查詢・調查／確認／準備／收拾整理", "pinyin": "Cháxún / Quèrèn / Zhǔnbèi / Shōushi zhěnglǐ", "bopomofo": "ㄔㄚˊ ㄒㄩㄣˊ ／ ㄑㄩㄝˋ ㄖㄣˋ ／ ㄓㄨㄣˇ ㄅㄟˋ ／ ㄕㄡ ㄕ˙", "en": "To look up (check) / To confirm / To prepare / To clean up (pack up)", "es": "Buscar (investigar) / Confirmar / Preparar / Recoger (ordenar)", "es_short": "Confirmar / Preparar / Recoger", "desc_zh": "生活與練球最常用的四個核心動詞：查路線（調べる）、確認時間（確認する）、熱身準備（準備する）、練完收球衣器材（片付ける）。", "desc_jp": "日常でも練習でも毎日使う4つの重要動詞です。"}, {"id": 282, "cat_zh": "日常高頻動詞與口語反應", "cat_jp": "日常頻出動詞・相づち・リアクション", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "もう一度ゆっくり言ってください。／日本語で何と言いますか？", "kana": "もういちどゆっくりいってください。／にほんごでなんといいますか？", "romaji": "Mō ichido yukkuri itte kudasai. / Nihongo de nan to iimasu ka?", "zh": "請再慢慢說一次。／這個用日文（中文）怎麼說？", "pinyin": "Qǐng zài mànmàn shuō yícì. / Zhège yòng rìwén (zhōngwén) zěnme shuō?", "bopomofo": "ㄑㄧㄥˇ ㄗㄞˋ ㄇㄢˋ ㄇㄢˋ ㄕㄨㄛ ㄧ ㄘˋ", "en": "Please say that again slowly. / How do you say this in Japanese (Chinese)?", "es": "Repítalo más despacio, por favor. / ¿Cómo se dice esto en japonés (español)?", "es_short": "Más despacio, por favor.", "desc_zh": "語言交換與外語溝通最強求生句：聽不清楚時請對方放慢語速，或直接指著東西問怎麼說。", "desc_jp": "語学学習や外国人のチームメイトと教え合う時に一番役立つ質問フレーズです。"}, {"id": 283, "cat_zh": "交通旅遊與緊急求助", "cat_jp": "交通・移動・宿泊・緊急トラブル", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "この電車は〇〇に行きますか？／乗り換えはどこですか？", "kana": "このでんしゃは〇〇にいきますか？／のりかえはどこですか？", "romaji": "Kono densha wa 〇〇 ni ikimasu ka? / Norikae wa doko desu ka?", "zh": "請問這班車有到〇〇嗎？／請問要在哪裡轉車？", "pinyin": "Qǐngwèn zhè bān chē yǒu dào 〇〇 ma? / Qǐngwèn yào zài nǎlǐ zhuǎnchē?", "bopomofo": "ㄓㄜˋ ㄅㄢ ㄔㄜ ㄧㄡˇ ㄉㄠˋ 〇〇 ㄇㄚ˙ ／ ㄗㄞˋ ㄋㄚˇ ㄌㄧˇ ㄓㄨㄢˇ ㄔㄜ", "en": "Does this train go to 〇〇? / Where do I transfer?", "es": "¿Este tren va a 〇〇? / ¿Dónde hago transbordo?", "es_short": "¿Dónde hago transbordo?", "desc_zh": "在東京、大阪或台北搭地鐵、捷運、火車去比賽場地時確認路線與轉乘站（乗り換え）。", "desc_jp": "電車や地下鉄で試合会場へ向かう時、行き先や乗り換え駅を確認する必須フレーズです。"}, {"id": 284, "cat_zh": "交通旅遊與緊急求助", "cat_jp": "交通・移動・宿泊・緊急トラブル", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "チェックインをお願いします。／荷物を預かってもらえますか？", "kana": "ちぇっくいんをおねがいします。／にもつをあずかってもらえますか？", "romaji": "Chekkuin o onegaishimasu. / Nimotsu o azukatte moraemasu ka?", "zh": "我要辦理入住（Check-in）。／請問可以先寄放行李嗎？", "pinyin": "Wǒ yào bànlǐ rùzhù. / Qǐngwèn kěyǐ xiān jìfàng xínglǐ ma?", "bopomofo": "ㄅㄢˋ ㄌㄧˇ ㄖㄨˋ ㄓㄨˋ ／ ㄐㄧˋ ㄈㄤˋ ㄒㄧㄥˊ ㄌㄧˇ", "en": "I'd like to check in, please. / Can you hold my luggage?", "es": "Quisiera hacer el check-in, por favor. / ¿Pueden guardar mi equipaje?", "es_short": "Quisiera hacer el check-in.", "desc_zh": "遠征比賽或出國旅遊入住飯店、青年旅館時，辦理入住與賽前寄放球袋行李必備。", "desc_jp": "遠征や旅行でホテルに宿泊する時、チェックインや荷物預かりをお願いする表現です。"}, {"id": 285, "cat_zh": "交通旅遊與緊急求助", "cat_jp": "交通・移動・宿泊・緊急トラブル", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "Wi-Fiのパスワードは何ですか？／充電してもいいですか？", "kana": "わいふぁいのぱすわーどはなんですか？／じゅうでんしてもいいですか？", "romaji": "Waifai no pasuwādo wa nan desu ka? / Jūden shite mo ii desu ka?", "zh": "請問 Wi-Fi 密碼是多少？／請問這裡可以充電嗎？", "pinyin": "Qǐngwèn Wi-Fi mìmǎ shì duōshǎo? / Qǐngwèn zhèlǐ kěyǐ chōngdiàn ma?", "bopomofo": "Wi-Fi ㄇㄧˋ ㄇㄚˇ ㄕˋ ㄉㄨㄛ ㄕㄠˇ ／ ㄎㄜˇ ㄧˇ ㄔㄨㄥ ㄉㄧㄢˋ ㄇㄚ˙", "en": "What is the Wi-Fi password? / May I charge my phone here?", "es": "¿Cuál es la contraseña del Wi-Fi? / ¿Puedo cargar mi móvil aquí?", "es_short": "¿Cuál es la clave del Wi-Fi?", "desc_zh": "在咖啡廳、飯店或休息室查詢網路密碼與借用插座充電的現代生活必備句。", "desc_jp": "カフェやホテルでWi-Fiパスワードやコンセント充電を確認する日常表現です。"}, {"id": 286, "cat_zh": "交通旅遊與緊急求助", "cat_jp": "交通・移動・宿泊・緊急トラブル", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "スマホ（財布）をなくしました！／助けてください！", "kana": "すまほ（さいふ）をなくしました！／たすけてください！", "romaji": "Sumaho (Saifu) o nakushimashita! / Tasukete kudasai!", "zh": "我的手機（錢包）不見了！／請幫幫我！", "pinyin": "Wǒ de shǒujī (qiánbāo) bújiàn le! / Qǐng bāngbāng wǒ!", "bopomofo": "ㄕㄡˇ ㄐㄧ ㄅㄨˊ ㄐㄧㄢˋ ㄌㄜ˙ ／ ㄑㄧㄥˇ ㄅㄤ ㄅㄤ ㄨㄛˇ", "en": "I lost my phone (wallet)! / Please help me!", "es": "¡Perdí mi móvil (cartera)! / ¡Ayúdeme, por favor!", "es_short": "¡Perdí mi móvil! / ¡Ayuda!", "desc_zh": "遺失隨身重要物品或遇到緊急狀況時，向車站人員、警察或路人求助的關鍵句。", "desc_jp": "スマホや財布を紛失した時や緊急時に助けを求める最重要フレーズです。"}, {"id": 287, "cat_zh": "交通旅遊與緊急求助", "cat_jp": "交通・移動・宿泊・緊急トラブル", "tag_zh": "生活用語", "tag_jp": "日常会話", "jp": "体調が悪いです。／病院（薬局）に行きたいです。", "kana": "たいちょうがわるいです。／びょういん（やっきょく）にいきたいです。", "romaji": "Taichō ga warui desu. / Byōin (Yakkyoku) ni ikitai desu.", "zh": "我身體不太舒服。／我想去醫院（藥局）。", "pinyin": "Wǒ shēntǐ bú tài shūfú. / Wǒ xiǎng qù yīyuàn (yàojú).", "bopomofo": "ㄕㄣ ㄊㄧˇ ㄅㄨˊ ㄊㄞˋ ㄕㄨ ㄈㄨˊ ／ ㄑㄩˋ ㄧ ㄩㄢˋ", "en": "I don't feel well. / I need to go to a hospital (pharmacy).", "es": "No me encuentro bien. / Quiero ir al hospital (a la farmacia).", "es_short": "No me encuentro bien.", "desc_zh": "感冒發燒、中暑或受傷需要就醫買藥時，向教練、領隊或櫃檯人員表達身體不適。", "desc_jp": "発熱・体調不良・怪我などで病院や薬局へ行きたい時に伝える表現です。"}, {"id": 288, "cat_zh": "交通旅遊與緊急求助", "cat_jp": "交通・移動・宿泊・緊急トラブル", "tag_zh": "生活單字", "tag_jp": "生活単語", "jp": "トイレ（お手洗い）／出口（でぐち）／入口（いりぐち）／非常口", "kana": "といれ（おてあらい）／でぐち／いりぐち／ひじょうぐち", "romaji": "Toire (Otearai) / Deguchi / Iriguchi / Hijōguchi", "zh": "廁所（洗手間）／出口／入口／緊急逃生出口", "pinyin": "Cèsuǒ (Xǐshǒujiān) / Chūkǒu / Rùkǒu / Jǐnjí táoshēng chūkǒu", "bopomofo": "ㄘㄜˋ ㄙㄨㄛˇ ／ ㄔㄨ ㄎㄡˇ ／ ㄖㄨˋ ㄎㄡˇ", "en": "Restroom (Toilet) / Exit / Entrance / Emergency exit", "es": "Baño (Aseo) / Salida / Entrada / Salida de emergencia", "es_short": "Baño / Salida / Entrada", "desc_zh": "在球場、車站、商場尋找洗手間與出入口標示最基礎的生活單字。", "desc_jp": "スタジアムや駅、商業施設でトイレや出入り口を確認する基本単語です。"}, {"id": 301, "cat_zh": "超商超市與購物會話", "cat_jp": "コンビニ・買い物・支払い", "tag_zh": "生活用語", "tag_jp": "生活表現", "jp": "悠遊卡にチャージできますか？", "kana": "ゆうゆうかーどに ちゃーじできますか？", "romaji": "Yūyū kādo ni chāji dekimasu ka?", "zh": "請問可以幫悠遊卡加值嗎？", "pinyin": "Qǐngwèn kěyǐ bāng yōuyóukǎ jiāzhí ma?", "bopomofo": "ㄑㄧㄥˇ ㄨㄣˋ ㄎㄜˇ ㄧˇ ㄅㄤ ㄧㄡ ㄧㄡˊ ㄎㄚˇ ㄐㄧㄚ ㄓˊ", "en": "Can I top up my EasyCard here?", "es": "¿Puedo recargar mi tarjeta EasyCard aquí?", "es_short": "Recargar EasyCard", "desc_zh": "在台北捷運站或超商櫃檯加值悠遊卡時使用，台灣常說「加值」（日文多用チャージ）。", "desc_jp": "MRTの駅やコンビニで悠遊卡（EasyCard）にチャージする時の定番フレーズです。"}, {"id": 302, "cat_zh": "超商超市與購物會話", "cat_jp": "コンビニ・買い物・支払い", "tag_zh": "生活用語", "tag_jp": "生活表現", "jp": "現金で払います。／クレジットカードは使えますか？", "kana": "げんきんではらいます。／くれじっとかーどはつかえますか？", "romaji": "Genkin de haraimasu. / Kurejitto kādo wa tsukaemasu ka?", "zh": "我付現金。／請問可以刷卡嗎？", "pinyin": "Wǒ fù xiànjīn. / Qǐngwèn kěyǐ shuākǎ ma?", "bopomofo": "ㄨㄛˇ ㄈㄨˋ ㄒㄧㄢˋ ㄐㄧㄣ ／ ㄎㄜˇ ㄧˇ ㄕㄨㄚ ㄎㄚˇ", "en": "I'll pay cash. / Do you take credit cards?", "es": "Pago en efectivo. / ¿Aceptan tarjeta de crédito?", "es_short": "Efectivo o tarjeta", "desc_zh": "夜市或傳統小吃攤多收現金（新台幣），百貨與部分餐廳可刷卡或行動支付。", "desc_jp": "夜市やローカル食堂は現金（TWD）中心、モールや飲食店はカード決済が可能な場合があります。"}, {"id": 303, "cat_zh": "超商超市與購物會話", "cat_jp": "コンビニ・買い物・支払い", "tag_zh": "生活單字", "tag_jp": "生活単語", "jp": "お釣り（おつり）／両替（りょうがえ）", "kana": "おつり／りょうがえ", "romaji": "Otsuri / Ryōgae", "zh": "找零／換錢", "pinyin": "Zhǎolíng / Huànqián", "bopomofo": "ㄓㄠˇ ㄌㄧㄥˊ ／ ㄏㄨㄢˋ ㄑㄧㄢˊ", "en": "Change / Currency exchange", "es": "Cambio / Cambio de moneda", "es_short": "Cambio", "desc_zh": "結帳確認找零金額或尋找換錢所時的常用詞彙。", "desc_jp": "会計時のお釣り確認や外貨両替に使う基本単語です。"}, {"id": 304, "cat_zh": "超商超市與購物會話", "cat_jp": "コンビニ・買い物・支払い", "tag_zh": "生活用語", "tag_jp": "生活表現", "jp": "これ、いくらですか？／合計いくらですか？", "kana": "これ、いくらですか？／ごうけいいくらですか？", "romaji": "Kore, ikura desu ka? / Gōkei ikura desu ka?", "zh": "這個多少錢？／總共多少錢？", "pinyin": "Zhège duōshǎo qián? / Zǒnggòng duōshǎo qián?", "bopomofo": "ㄓㄜˋ ㄍㄜ˙ ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ", "en": "How much is this? / How much is the total?", "es": "¿Cuánto cuesta esto? / ¿Cuánto es en total?", "es_short": "¿Cuánto cuesta?", "desc_zh": "逛市集、伴手禮店或確認帳單總金額時最直接的問句。", "desc_jp": "市場やお土産店、会計時に値段や合計金額を確認する基本表現です。"}, {"id": 305, "cat_zh": "超商超市與購物會話", "cat_jp": "コンビニ・買い物・支払い", "tag_zh": "生活用語", "tag_jp": "生活表現", "jp": "領収書に会社名を入れてください。", "kana": "りょうしゅうしょにかいしゃめいをいれてください。", "romaji": "Ryōshūsho ni kaishamei o irete kudasai.", "zh": "請幫我打統編（開立公司抬頭收據）。", "pinyin": "Qǐng bāng wǒ dǎ tǒngbiān.", "bopomofo": "ㄑㄧㄥˇ ㄅㄤ ㄨㄛˇ ㄉㄚˇ ㄊㄨㄥˇ ㄅㄧㄢ", "en": "Please put the company tax ID on the receipt.", "es": "Por favor, incluya el NIF/RUC de la empresa en el recibo.", "es_short": "Recibo con RUC/NIF", "desc_zh": "出差、帶隊或代墊費用時，台灣結帳常會被問到「要打統編嗎？」。", "desc_jp": "出張や遠征の経費精算で、台湾の統一編號（統編）をレシートに入れる時の表現です。"}, {"id": 306, "cat_zh": "餐廳點餐與飲食文化", "cat_jp": "レストラン・屋台・注文", "tag_zh": "生活用語", "tag_jp": "生活表現", "jp": "小籠包と牛肉麺をひとつずつください。", "kana": "しょうろんぽうとぎゅうにくめんをひとつずつください。", "romaji": "Shōronpō to gyūnikumen o hitotsuzutsu kudasai.", "zh": "請給我小籠包和牛肉麵各一份。", "pinyin": "Qǐng gěi wǒ xiǎolóngbāo hé niúròumiàn gè yīfèn.", "bopomofo": "ㄒㄧㄠˇ ㄌㄨㄥˊ ㄅㄠ ㄏㄜˊ ㄋㄧㄡˊ ㄖㄡˋ ㄇㄧㄢˋ", "en": "One xiao long bao and one beef noodle soup, please.", "es": "Un xiaolongbao y una sopa de fideos con carne, por favor.", "es_short": "Pedido de comida", "desc_zh": "接待日本高中生或朋友吃台灣經典美食時可直接套用的點餐句。", "desc_jp": "台湾グルメの定番を注文する時にそのまま使えるフレーズです。"}, {"id": 307, "cat_zh": "餐廳點餐與飲食文化", "cat_jp": "レストラン・屋台・注文", "tag_zh": "生活用語", "tag_jp": "生活表現", "jp": "アレルギーがあります。（エビ・ピーナッツ・卵）", "kana": "あれるぎーがあります。", "romaji": "Arerugī ga arimasu.", "zh": "我有食物過敏（蝦／花生／蛋）。", "pinyin": "Wǒ yǒu shíwù guòmǐn (xiā / huāshēng / dàn).", "bopomofo": "ㄨㄛˇ ㄧㄡˇ ㄕˊ ㄨˋ ㄍㄨㄛˋ ㄇㄧㄣˇ", "en": "I have a food allergy (shrimp/peanuts/eggs).", "es": "Tengo alergia alimentaria (camarones/maní/huevo).", "es_short": "Alergia alimentaria", "desc_zh": "帶團或聚餐前務必確認的安全性句型，尤其是花生粉與海鮮。", "desc_jp": "団体食事やB&S案内で、アレルギー（えび・落花生・卵など）を確認する重要表現です。"}, {"id": 308, "cat_zh": "餐廳點餐與飲食文化", "cat_jp": "レストラン・屋台・注文", "tag_zh": "生活用語", "tag_jp": "生活表現", "jp": "ベジタリアン（素食）のメニューはありますか？", "kana": "べじたりあんのめにゅーはありますか？", "romaji": "Bejitarian no menyū wa arimasu ka?", "zh": "請問有素食（蔬食）餐點嗎？", "pinyin": "Qǐngwèn yǒu sùshí cāndiǎn ma?", "bopomofo": "ㄑㄧㄥˇ ㄨㄣˋ ㄧㄡˇ ㄙㄨˋ ㄕˊ", "en": "Do you have vegetarian options?", "es": "¿Tienen opciones vegetarianas?", "es_short": "Opciones vegetarianas", "desc_zh": "台灣素食文化發達，可用「素食」詢問全素或蛋奶素選項。", "desc_jp": "台湾はベジタリアン（素食）の選択肢が豊富なため、確認時に役立ちます。"}, {"id": 309, "cat_zh": "餐廳點餐與飲食文化", "cat_jp": "レストラン・屋台・注文", "tag_zh": "生活用語", "tag_jp": "生活表現", "jp": "ティッシュ（ウェットティッシュ）をもらえますか？", "kana": "てぃっしゅをもらえますか？", "romaji": "Tisshu o moraemasu ka?", "zh": "請問可以給我衛生紙（濕紙巾）嗎？", "pinyin": "Qǐngwèn kěyǐ gěi wǒ wèishēngzhǐ ma?", "bopomofo": "ㄨㄟˋ ㄕㄥ ㄓˇ ／ ㄕ ㄓˇ ㄐㄧㄣ", "en": "Can I have some tissues (wet wipes)?", "es": "¿Me puede dar servilletas (toallitas húmedas)?", "es_short": "Servilletas / Toallitas", "desc_zh": "夜市或小吃店用餐時常需自備或向店家索取面紙與濕紙巾。", "desc_jp": "屋台や食堂でティッシュやウェットティッシュをお願いする時の表現です。"}, {"id": 310, "cat_zh": "餐廳點餐與飲食文化", "cat_jp": "レストラン・屋台・注文", "tag_zh": "生活用語", "tag_jp": "生活表現", "jp": "タピオカミルクティー、甘さ控えめ・氷少なめで。", "kana": "たぴおかみるくてぃー、あさひかえめで。", "romaji": "Tapioka miruku tī, amasa hikaeme de.", "zh": "珍珠奶茶微糖少冰，謝謝。", "pinyin": "Zhēnzhū nǎichá wéitáng shǎobīng, xièxie.", "bopomofo": "ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ㄨㄟˊ ㄊㄤˊ ㄕㄠˇ ㄅㄧㄥ", "en": "Bubble milk tea, less sugar and less ice, please.", "es": "Té con leche y perlas, poca azúcar y poco hielo.", "es_short": "Bubble tea personalizado", "desc_zh": "手搖飲點餐最經典組合，台灣也常說「微糖微冰」或「無糖去冰」。", "desc_jp": "台湾のドリンクスタンドで定番の甘さ・氷指定フレーズです。"}, {"id": 311, "cat_zh": "交通旅遊與緊急求助", "cat_jp": "交通・集合・案内", "tag_zh": "生活用語", "tag_jp": "生活表現", "jp": "集合時間は何時ですか？／ここで待ち合わせましょう。", "kana": "しゅうごうじかんはなんじですか？", "romaji": "Shūgō jikan wa nanji desu ka?", "zh": "集合時間是幾點？／我們在這裡集合吧。", "pinyin": "Jíhé shíjiān shì jǐdiǎn? / Wǒmen zài zhèlǐ jíhé ba.", "bopomofo": "ㄐㄧˊ ㄏㄜˊ ㄕˊ ㄐㄧㄢ ㄕˋ ㄐㄧˇ ㄉㄧㄢˇ", "en": "What time do we meet? / Let's meet here.", "es": "¿A qué hora nos reunimos? / Quedamos aquí.", "es_short": "Hora y lugar de encuentro", "desc_zh": "B&S 帶隊或自由行分組解散前，務必確認集合時間與明確地標。", "desc_jp": "B&Sや自由行動の前に集合時間と場所を確認する必須フレーズです。"}, {"id": 312, "cat_zh": "交通旅遊與緊急求助", "cat_jp": "交通・集合・案内", "tag_zh": "生活用語", "tag_jp": "生活表現", "jp": "タクシー乗り場はどこですか？", "kana": "たくしーのりばはどこですか？", "romaji": "Takushī noriba wa doko desu ka?", "zh": "請問計程車招呼站在哪裡？", "pinyin": "Qǐngwèn jìchéngchē zhāohūzhàn zài nǎlǐ?", "bopomofo": "ㄐㄧˋ ㄔㄥˊ ㄔㄜ ㄓㄠ ㄏㄨ ㄓㄢˋ", "en": "Where is the taxi stand?", "es": "¿Dónde está la parada de taxis?", "es_short": "Parada de taxis", "desc_zh": "車站、百貨或場館結束後尋找排班計程車乘車處時使用。", "desc_jp": "駅や施設を出た後、タクシー乗り場を探す時の定番質問です。"}, {"id": 313, "cat_zh": "交通旅遊與緊急求助", "cat_jp": "交通・集合・案内", "tag_zh": "生活用語", "tag_jp": "生活表現", "jp": "Uber（配車アプリ）を呼んでもいいですか？", "kana": "うーばーをよんでもいいですか？", "romaji": "Ūbā o yonde mo ii desu ka?", "zh": "請問可以叫 Uber 嗎？", "pinyin": "Qǐngwèn kěyǐ jiào Uber ma?", "bopomofo": "ㄎㄜˇ ㄧˇ ㄐㄧㄠˋ Uber ㄇㄚ˙", "en": "Can I call an Uber here?", "es": "¿Puedo pedir un Uber aquí?", "es_short": "Pedir Uber", "desc_zh": "台灣市區常搭配 Uber 或 55688 叫車，上車前核對車號與司機姓名。", "desc_jp": "台湾ではUberなどの配車アプリも便利です。乗車前にナンバーを確認しましょう。"}, {"id": 314, "cat_zh": "交通旅遊與緊急求助", "cat_jp": "交通・集合・案内", "tag_zh": "生活用語", "tag_jp": "生活表現", "jp": "高鐵（新幹線）の切符はどこで買えますか？", "kana": "こうてつのきっぷはどこで買えますか？", "romaji": "Kōtetsu no kippu wa doko de kaemasu ka?", "zh": "請問高鐵票要去哪裡買？", "pinyin": "Qǐngwèn gāotiěpiào yào qù nǎlǐ mǎi?", "bopomofo": "ㄍㄠ ㄊㄧㄝˇ ㄆㄧㄠˋ ㄧㄠˋ ㄑㄩˋ ㄋㄚˇ ㄌㄧˇ ㄇㄞˇ", "en": "Where can I buy High Speed Rail (HSR) tickets?", "es": "¿Dónde puedo comprar boletos del tren de alta velocidad?", "es_short": "Boletos de HSR", "desc_zh": "跨縣市移動（如台北往返新竹、台中、高雄）搭乘台灣高鐵時使用。", "desc_jp": "台北から新竹・台中・高雄などへ移動する際、台湾高鐵（HSR）の切符売り場を聞く表現です。"}, {"id": 315, "cat_zh": "交通旅遊與緊急求助", "cat_jp": "交通・集合・案内", "tag_zh": "生活用語", "tag_jp": "生活表現", "jp": "スーツケース（大きな荷物）を預けたいです。", "kana": "すーつけーすをあずけたいです。", "romaji": "Sūtsukēsu o azuketai desu.", "zh": "我想寄放行李箱。", "pinyin": "Wǒ xiǎng jìfàng xínglǐxiāng.", "bopomofo": "ㄐㄧˋ ㄈㄤˋ ㄒㄧㄥˊ ㄌㄧˇ ㄒㄧㄤ", "en": "I'd like to store my suitcase.", "es": "Quiero dejar mi maleta en consigna.", "es_short": "Guardar maleta", "desc_zh": "飯店退房後或車站寄物櫃滿時，向櫃檯詢問寄放行李。", "desc_jp": "チェックアウト後や駅でスーツケースを預けたい時の表現です。"}, {"id": 316, "cat_zh": "生活用語與球隊社交", "cat_jp": "文化交流・挨拶・感想", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "台湾の高校生の学校生活はどうですか？", "kana": "たいわんのこうこうせいのがっこうせいかつは どうですか？", "romaji": "Taiwan no kōkōsei no gakkō seikatsu wa dō desu ka?", "zh": "台灣高中生的學校生活是什麼感覺？", "pinyin": "Táiwān gāozhōngshēng de xuéxiào shēnghuó shì shénme gǎnjué?", "bopomofo": "ㄒㄩㄝˊ ㄒㄧㄠˋ ㄕㄥ ㄏㄨㄛˊ", "en": "What is high school life like in Taiwan?", "es": "¿Cómo es la vida escolar de los estudiantes en Taiwán?", "es_short": "Vida escolar en Taiwán", "desc_zh": "台日高中生交流時最容易打開話匣子的提問。", "desc_jp": "日台高校生交流で盛り上がる定番の質問フレーズです。"}, {"id": 317, "cat_zh": "生活用語與球隊社交", "cat_jp": "文化交流・挨拶・感想", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "日本語がすごく上手ですね！", "kana": "にほんごがすごくじょうずですね！", "romaji": "Nihongo ga sugoku jōzu desu ne!", "zh": "你的日文講得真好！", "pinyin": "Nǐ de rìwén jiǎng de zhēn hǎo!", "bopomofo": "ㄖˋ ㄨㄣˊ ㄐㄧㄤˇ ㄉㄜ˙ ㄓㄣ ㄏㄠˇ", "en": "Your Japanese is really good!", "es": "¡Hablas muy bien japonés!", "es_short": "¡Qué buen japonés!", "desc_zh": "與日本師生或球友互動時表達讚美與感謝的親切句型。", "desc_jp": "台湾の学生やスタッフに感謝と敬意を伝える時の定番フレーズです。"}, {"id": 318, "cat_zh": "生活用語與球隊社交", "cat_jp": "文化交流・挨拶・感想", "tag_zh": "日常對話", "tag_jp": "日常会話", "jp": "また絶対来たいです！", "kana": "またぜったいきたいです！", "romaji": "Mata zettai kitai desu!", "zh": "我以後一定還要再來！", "pinyin": "Wǒ yǐhòu yīdìng hái yào zài lái!", "bopomofo": "ㄧˇ ㄏㄡˋ ㄧ ㄉㄧㄥˋ ㄏㄞˊ ㄧㄠˋ ㄗㄞˋ ㄌㄞˊ", "en": "I definitely want to come back again!", "es": "¡Definitivamente quiero volver algún día!", "es_short": "¡Quiero volver!", "desc_zh": "交流結束或離境送別時最溫暖的結尾句。", "desc_jp": "交流や旅行の終わりに伝える、喜ばれる結びの言葉です。"}, {"id": 319, "cat_zh": "練球生活與球隊日常", "cat_jp": "体調管理・セルフケア", "tag_zh": "球隊日常", "tag_jp": "チーム日常", "jp": "日焼け止めを塗った方がいいよ。", "kana": "ひやけどめをぬったほうがいいよ。", "romaji": "Hiyakedome o nutta hō ga ii yo.", "zh": "建議擦防曬乳喔。", "pinyin": "Jiànyì cā fángshàirǔ o.", "bopomofo": "ㄈㄤˊ ㄕㄞˋ ㄖㄨˇ", "en": "You should put on sunscreen.", "es": "Conviene que te pongas protector solar.", "es_short": "Protector solar", "desc_zh": "白天在戶外球場或逛街時提醒隊友防曬。", "desc_jp": "屋外グラウンドや観光中に日焼け対策を呼びかける一言です。"}, {"id": 320, "cat_zh": "練球生活與球隊日常", "cat_jp": "体調管理・セルフケア", "tag_zh": "球隊日常", "tag_jp": "チーム日常", "jp": "モバイルバッテリーを貸してもらえますか？", "kana": "もばいるばってりーをかしてもらえますか？", "romaji": "Mobairu batterī o kashite moraemasu ka?", "zh": "請問可以借我行動電源嗎？", "pinyin": "Qǐngwèn kěyǐ jiè wǒ xíngdòng diànyuán ma?", "bopomofo": "ㄒㄧㄥˊ ㄉㄨㄥˋ ㄉㄧㄢˋ ㄩㄢˊ", "en": "Could I borrow a power bank?", "es": "¿Me puedes prestar una batería portátil?", "es_short": "Batería portátil", "desc_zh": "整天拍照、查地圖與翻譯時手機電量容易見底，借行動電源超高頻。", "desc_jp": "写真やマップ利用で電池が減りやすい時に便利なフレーズです。"}];
+let starred = new Set(JSON.parse(localStorage.getItem('tw_jp_en_es_starred_life_v1') || '[]'));
+let filtered = [...DATA], isPlaying = false, qIdx = 0;
+const searchInput = document.getElementById('searchInput');
+const categorySelect = document.getElementById('categorySelect');
+const onlyStarred = document.getElementById('onlyStarred');
+const rateRange = document.getElementById('rateRange');
+const rateVal = document.getElementById('rateVal');
+const seqModeSelect = document.getElementById('seqModeSelect');
+const vocabBody = document.getElementById('vocabBody');
+const countDisplay = document.getElementById('countDisplay');
+
+let voiceCache = { jp: null, zh: null, en: null, es: null };
+let activeUtterances = [];
+let speechFallbackTimer = null;
+
+function pickVoices() {
+  if (!('speechSynthesis' in window)) return;
+  const list = window.speechSynthesis.getVoices() || [];
+  if (!list.length) return;
+  voiceCache.jp = list.find(v => v.lang && v.lang.toLowerCase().startsWith('ja')) || null;
+  voiceCache.zh = list.find(v => v.lang && v.lang.toLowerCase() === 'zh-tw') || list.find(v => v.lang && v.lang.toLowerCase().startsWith('zh')) || null;
+  voiceCache.en = list.find(v => v.lang && v.lang.toLowerCase().startsWith('en')) || null;
+  voiceCache.es = list.find(v => v.lang && v.lang.toLowerCase().startsWith('es')) || null;
+}
+if ('speechSynthesis' in window) {
+  pickVoices();
+  window.speechSynthesis.onvoiceschanged = pickVoices;
+}
+
+function unlockVoice() {
+  pickVoices();
+  const statusEl = document.getElementById('voiceStatus');
+  if (!('speechSynthesis' in window)) {
+    if (statusEl) statusEl.textContent = '⚠️ 此瀏覽器不支援語音朗讀';
+    return;
+  }
+  try {
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.resume();
+    const ping = new SpeechSynthesisUtterance(' ');
+    ping.volume = 0.05;
+    activeUtterances.push(ping);
+    window.speechSynthesis.speak(ping);
+    if (statusEl) statusEl.textContent = '✅ 語音已啟動';
+  } catch (err) {
+    if (statusEl) statusEl.textContent = '⚠️ 語音啟動失敗';
+  }
+}
+
+function highlightRow(id) {
+  document.querySelectorAll('tr.active-row').forEach(r => r.classList.remove('active-row'));
+  if (id !== null) { const el = document.getElementById('row-' + id); if (el) el.classList.add('active-row'); }
+}
+
+function cleanForSpeech(text, lang) {
+  let s = String(text || '')
+    .replace(/（[^）]*）/g, '')
+    .replace(/\([^)]*\)/g, '')
+    .replace(/／/g, '，')
+    .replace(/\//g, '，')
+    .trim();
+  if (lang === 'ja-JP') s = s.replace(/〇〇/g, 'アレックス');
+  else if (lang === 'zh-TW') s = s.replace(/〇〇/g, '小林');
+  else s = s.replace(/〇〇/g, 'Alex');
+  return s;
+}
+
+function speak(text, lang, rowId=null, onDone=null) {
+  const statusEl = document.getElementById('voiceStatus');
+  highlightRow(rowId);
+  if (speechFallbackTimer) { clearTimeout(speechFallbackTimer); speechFallbackTimer = null; }
+
+  const cleaned = cleanForSpeech(text, lang);
+  if (!('speechSynthesis' in window)) {
+    if (statusEl) statusEl.textContent = '⚠️ 瀏覽器不支援語音';
+    speechFallbackTimer = setTimeout(() => { if (!onDone) highlightRow(null); if (onDone) onDone(); }, 900);
+    return;
+  }
+
+  pickVoices();
+  try {
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.resume();
+  } catch (e) {}
+
+  const u = new SpeechSynthesisUtterance(cleaned || text);
+  u.lang = lang;
+  u.rate = parseFloat(rateRange.value) || 0.95;
+  u.volume = 1;
+  if (lang === 'ja-JP' && voiceCache.jp) u.voice = voiceCache.jp;
+  if (lang === 'zh-TW' && voiceCache.zh) u.voice = voiceCache.zh;
+  if (lang === 'en-US' && voiceCache.en) u.voice = voiceCache.en;
+  if (lang === 'es-ES' && voiceCache.es) u.voice = voiceCache.es;
+
+  activeUtterances.push(u);
+  let finished = false;
+  const finish = () => {
+    if (finished) return;
+    finished = true;
+    if (speechFallbackTimer) { clearTimeout(speechFallbackTimer); speechFallbackTimer = null; }
+    activeUtterances = activeUtterances.filter(x => x !== u);
+    if (!onDone) highlightRow(null);
+    if (onDone) onDone();
+  };
+
+  u.onend = () => {
+    if (statusEl) statusEl.textContent = '🔊 播放完成';
+    finish();
+  };
+  u.onerror = (ev) => {
+    if (statusEl) statusEl.textContent = '⚠️ 語音受限或無對應語音包';
+    finish();
+  };
+
+  // Guard against browsers where onend never fires
+  const estMs = Math.max(2500, Math.min(12000, cleaned.length * 240));
+  speechFallbackTimer = setTimeout(finish, estMs);
+
+  if (statusEl) statusEl.textContent = `🔊 朗讀中 (${lang})`;
+  try {
+    window.speechSynthesis.speak(u);
+  } catch (e) {
+    finish();
+  }
+}
+function speakSeq(item, mode, onAllDone=null) {
+  if (!('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
+  highlightRow(item.id);
+  const steps = mode === 'jp-zh' ? [[item.jp,'ja-JP'],[item.zh,'zh-TW']] : mode === 'zh-jp' ? [[item.zh,'zh-TW'],[item.jp,'ja-JP']] : [[item.jp,'ja-JP'],[item.zh,'zh-TW'],[item.en,'en-US'],[item.es,'es-ES']];
+  let i = 0;
+  const next = () => {
+    if (i >= steps.length) { highlightRow(null); if (onAllDone) onAllDone(); return; }
+    speak(steps[i][0], steps[i][1], item.id, () => { i++; setTimeout(next, 240); });
+  };
+  next();
+}
+function toggleStar(id) {
+  if (starred.has(id)) starred.delete(id); else starred.add(id);
+  localStorage.setItem('tw_jp_en_es_starred_life_v1', JSON.stringify([...starred]));
+  render();
+}
+function render() {
+  const q = searchInput.value.trim().toLowerCase(), cat = categorySelect.value, starOnly = onlyStarred.checked;
+  filtered = DATA.filter(d => {
+    if (cat !== 'ALL' && d.cat_zh !== cat) return false;
+    if (starOnly && !starred.has(d.id)) return false;
+    if (q) {
+      const hay = `${d.jp} ${d.kana} ${d.zh} ${d.pinyin} ${d.en} ${d.es} ${d.desc_zh} ${d.cat_zh}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  countDisplay.textContent = `顯示 ${filtered.length} / ${DATA.length} 組`;
+  vocabBody.innerHTML = '';
+  const frag = document.createDocumentFragment();
+  filtered.forEach(d => {
+    const tr = document.createElement('tr'); tr.id = 'row-' + d.id;
+
+    const tdStar = document.createElement('td');
+    tdStar.style.textAlign = 'center';
+    const starBtn = document.createElement('button');
+    starBtn.className = 'btn';
+    starBtn.style.background = 'transparent';
+    starBtn.style.fontSize = '1.15rem';
+    starBtn.textContent = starred.has(d.id) ? '⭐' : '☆';
+    starBtn.onclick = () => toggleStar(d.id);
+    tdStar.appendChild(starBtn);
+
+    const tdAudio = document.createElement('td');
+    const grid = document.createElement('div');
+    grid.className = 'audio-grid';
+
+    const makeAudioBtn = (cls, label, text, lang) => {
+      const b = document.createElement('button');
+      b.className = 'btn ' + cls;
+      b.type = 'button';
+      b.textContent = label;
+      b.onclick = () => { isPlaying = false; speak(text, lang, d.id); };
+      return b;
+    };
+    grid.appendChild(makeAudioBtn('btn-jp', '🇯🇵 日語', d.jp, 'ja-JP'));
+    grid.appendChild(makeAudioBtn('btn-zh', '🇹🇼 台語', d.zh, 'zh-TW'));
+    grid.appendChild(makeAudioBtn('btn-en', '🇬🇧 EN', d.en, 'en-US'));
+    grid.appendChild(makeAudioBtn('btn-es', '🇪🇸 ES', d.es, 'es-ES'));
+    tdAudio.appendChild(grid);
+
+    const tdCat = document.createElement('td');
+    tdCat.innerHTML = `<div style="font-weight:700;">${d.cat_zh}</div><span class="tag">${d.tag_zh}</span>`;
+
+    const tdJp = document.createElement('td');
+    tdJp.innerHTML = `<span class="jp-main">${d.jp}</span><span class="sub">${d.kana}</span>`;
+
+    const tdZh = document.createElement('td');
+    tdZh.innerHTML = `<span class="zh-main">${d.zh}</span><span class="sub">${d.pinyin || ''}</span>`;
+
+    const tdEnEs = document.createElement('td');
+    tdEnEs.innerHTML = `<div style="font-weight:700;color:#4c1d95;">EN: ${d.en}</div><div style="font-weight:700;color:#92400e;margin-top:3px;">ES: ${d.es}</div>`;
+
+    const tdDesc = document.createElement('td');
+    tdDesc.style.fontSize = '0.83rem';
+    tdDesc.innerHTML = `${d.desc_zh}<span class="sub">🇯🇵 ${d.desc_jp}</span>`;
+
+    tr.appendChild(tdStar);
+    tr.appendChild(tdAudio);
+    tr.appendChild(tdCat);
+    tr.appendChild(tdJp);
+    tr.appendChild(tdZh);
+    tr.appendChild(tdEnEs);
+    tr.appendChild(tdDesc);
+    frag.appendChild(tr);
+  });
+  vocabBody.appendChild(frag);
+}
+function playQueue() {
+  if (!isPlaying || qIdx >= filtered.length) { isPlaying = false; highlightRow(null); return; }
+  const item = filtered[qIdx];
+  const el = document.getElementById('row-' + item.id);
+  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  speakSeq(item, seqModeSelect.value, () => { if (isPlaying) { qIdx++; setTimeout(playQueue, 600); } });
+}
+document.getElementById('playAllBtn').onclick = () => { if (filtered.length) { isPlaying = true; qIdx = 0; playQueue(); } };
+document.getElementById('stopBtn').onclick = () => { isPlaying = false; if (speechFallbackTimer) { clearTimeout(speechFallbackTimer); speechFallbackTimer = null; } if ('speechSynthesis' in window) window.speechSynthesis.cancel(); highlightRow(null); };
+rateRange.oninput = () => { rateVal.textContent = parseFloat(rateRange.value).toFixed(2); };
+searchInput.oninput = categorySelect.onchange = onlyStarred.onchange = render;
+render();
+</script>
+</body>
+</html>
